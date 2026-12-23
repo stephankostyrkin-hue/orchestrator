@@ -150,6 +150,6 @@ Updater scenarios deliberately omit command syntax. Read current `template_updat
 
 ## Разработка и свидетельства
 
-Контрольные суммы и объём синтетических проверок 0.1.1 указаны в docs/developer-checks.json исходного комплекта версии 0.5.0. Работа в среде получателя требует отдельной проверки.
+
 
 The catalog alone grants no permission to run scenarios.

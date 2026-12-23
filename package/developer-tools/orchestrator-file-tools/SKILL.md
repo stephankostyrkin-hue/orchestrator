@@ -15,7 +15,7 @@ metadata:
 
 Five local file utilities (0.1.1) plus a separate read-only trace checker. Load as needed. They provide no plugin, agent controller, background process, execution authorization, or access to the rest of a profile.
 
-Version 0.1.1 updates the rollback documentation and rejects non-UTF-8-encodable JSON strings before file operations. The 0.5.0 package records targeted synthetic CLI checks. See docs/developer-checks.json in the source package for the exact coverage. See [the updater reference](references/template-update.md).
+Version 0.1.1 updates the rollback documentation and rejects non-UTF-8-encodable JSON strings before file operations. See [the updater reference](references/template-update.md).
 
 ## Trace review on request
 

@@ -48,7 +48,7 @@
 
 ## 8. Developer Tools
 
-`check_scenarios.py`, `context_weight.py`, `project_check.py`, `rule_duplicates.py`, `template_update.py` входят в `orchestrator-file-tools`. Авторские metadata Stephan Kostyrkin, Hermes Agent сохранены. Применимость разрешения владельца ограничена принадлежащими ему материалами; сведения об адресных проверках находятся в docs/developer-checks.json. В тот же каталог перенесён review_run.py из project-orchestrator 0.4.9 с сохранением исходных байтов и применимых условий.
+`check_scenarios.py`, `context_weight.py`, `project_check.py`, `rule_duplicates.py`, `template_update.py` входят в `orchestrator-file-tools`. Авторские metadata Stephan Kostyrkin, Hermes Agent сохранены. Применимость разрешения владельца ограничена принадлежащими ему материалами. В тот же каталог перенесён review_run.py из project-orchestrator 0.4.9 с сохранением исходных байтов и применимых условий.
 
 ## Дополнение 0.4.4: оригинальные методы
 

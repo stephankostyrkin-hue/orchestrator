@@ -59,5 +59,5 @@ Every `delta` is current minus baseline. Match files by stored absolute path and
 
 ## Статус проверки
 
-Контрольные суммы и объём синтетических проверок 0.1.1 указаны в docs/developer-checks.json исходного комплекта версии 0.5.0. Работа в среде получателя требует отдельной проверки.
+
 Future verification requires a separate request and task-owned synthetic files in an authorized scratch directory. It does not establish model behavior.

@@ -16,13 +16,12 @@
   "stage_skill_count": 34,
   "additional_cross_cutting_count": 8,
   "developer_skill_count": 1,
-  "verification_scope": "File integrity and profile membership. See docs/VERIFICATION.md for limitations.",
   "file_count_excluding_manifest": 255,
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 1717,
-      "sha256": "ef83e95a7251bc01a5744218f6abf5374aa574a925c5f306f894f515539cb2f5"
+      "bytes": 486,
+      "sha256": "f8395a56903ac923df27bee5ed282bcc21263b8f9a53f3a30a1bfd0ef9a9942e"
     },
     {
       "path": "CONNECT-FULL.txt",
@@ -51,8 +50,8 @@
     },
     {
       "path": "DISTRIBUTION-TERMS.md",
-      "bytes": 4304,
-      "sha256": "66d0d5a2ece01d01d6d6746793b0dd88fd009dbc31217e84ff73e5a6f371e11c"
+      "bytes": 3913,
+      "sha256": "a09076a0a5794f456a159aace2cbf39ad0cf28fd92770974b6f620ed08ddcdce"
     },
     {
       "path": "README.md",
@@ -66,28 +65,28 @@
     },
     {
       "path": "THIRD-PARTY-NOTICES.md",
-      "bytes": 7018,
-      "sha256": "5a9dc9c341bb53c312a3e37d05a5f36a7e5d7f0b6b337fbe00921cd499277d7b"
+      "bytes": 6910,
+      "sha256": "fd2cf4b5914063e18eb2d5356852bc5c2378a1cc1ded2c2a0557f1af6565f60d"
     },
     {
       "path": "developer-tools/README.md",
-      "bytes": 2481,
-      "sha256": "79b7c6fa75d411ab93f0b1993d7b34d80bf97c1add3720e7a44e73f630d8549b"
+      "bytes": 1036,
+      "sha256": "5daff54c3d4d1e5c2e05ac82e267c00a0a4a64c6d7d1c45c73e71fa67fef6721"
     },
     {
       "path": "developer-tools/orchestrator-file-tools/SKILL.md",
-      "bytes": 7121,
-      "sha256": "95504a0f20b0022a782b2178e52ab8887a5edbeb583734199edebe3a620758dc"
+      "bytes": 6987,
+      "sha256": "3bbba2a5025cdbbce1a348ce7c05aec4aafbaed14a6fed62d0ace1bd80f4e618"
     },
     {
       "path": "developer-tools/orchestrator-file-tools/references/project-scenarios.md",
-      "bytes": 12451,
-      "sha256": "237d8f708456d472a52b31a17ba8c75d118af16f4bea2d44351804e20b475da4"
+      "bytes": 12151,
+      "sha256": "67ed30bd8176d17e3c7a03e3d8c0639c764c3b9173ecd81fac73849b46e053b9"
     },
     {
       "path": "developer-tools/orchestrator-file-tools/references/read-tools.md",
-      "bytes": 7096,
-      "sha256": "ccc68469e22191a739127aab4cc00ccf1421dcd36cb1e029879869f2a528b21a"
+      "bytes": 6796,
+      "sha256": "84c50cc4acbee0ff15bdff003b1ec3950c3ca4621e789de7b689e30e86959adc"
     },
     {
       "path": "developer-tools/orchestrator-file-tools/references/review-run.md",
@@ -101,8 +100,8 @@
     },
     {
       "path": "developer-tools/orchestrator-file-tools/references/template-update.md",
-      "bytes": 11489,
-      "sha256": "661fb8e0e23ccbafafb28bd114cba2584d6f61a1d386ab319b00e1982fd6575b"
+      "bytes": 11189,
+      "sha256": "f78450789568926bafdcd1bc7374973b0dcc112aab808027a14dfc308f4c2cb2"
     },
     {
       "path": "developer-tools/orchestrator-file-tools/scripts/check_scenarios.py",
@@ -136,18 +135,8 @@
     },
     {
       "path": "docs/METHODS.md",
-      "bytes": 10786,
-      "sha256": "8b220369e87dfde4216b8b136a1efe0653117fdfdef329548ad9dfcaa9c67c6b"
-    },
-    {
-      "path": "docs/VERIFICATION.md",
-      "bytes": 651,
-      "sha256": "86bdebf35a74f36875e0396b2e5e7fa060744bcdd2e8cbfac28692605f796a35"
-    },
-    {
-      "path": "docs/developer-checks.json",
-      "bytes": 4123,
-      "sha256": "6e6ce5c6d2ad2f746a67fa34560f2b16ed809507f6f039a44edd3fc5fabe845c"
+      "bytes": 4950,
+      "sha256": "b0ffb2251794048913565bf05a2c9c5265af9f6cd78d3dd84b5cda555d484c34"
     },
     {
       "path": "legal/LICENSE-SOURCES.md",
