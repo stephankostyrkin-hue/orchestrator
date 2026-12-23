@@ -25,23 +25,23 @@
     },
     {
       "path": "CONNECT-FULL.txt",
-      "bytes": 1807,
-      "sha256": "f2b386cec44220b547ac52fdd772f1e2c634b73ed3c61160e0de504cfeb1aaf2"
+      "bytes": 502,
+      "sha256": "2ae8ec7e591f366a3a2f8137e3218acc6b86c0dc54a92d3fc16d50e840c296c1"
     },
     {
       "path": "CONNECT-TOOLS.txt",
-      "bytes": 1171,
-      "sha256": "c5b3fba3f576d27767e5da71677864c35ba4ef44f8c5d215304a87f9d55d80d5"
+      "bytes": 579,
+      "sha256": "7a73f1490755d73be6ced8309b5cf8a725aa78e50e37af0da77c83aa5c26687f"
     },
     {
       "path": "CONNECT.en.txt",
-      "bytes": 835,
-      "sha256": "dd4f805488a3539ff26d263504dd867edddb5da551ff1de8cc6b6a985d8e8080"
+      "bytes": 505,
+      "sha256": "f72b574d22d7d3ba366bc20467d90828e96b81742b57d2151b6381a202879027"
     },
     {
       "path": "CONNECT.txt",
-      "bytes": 174,
-      "sha256": "fc091b0c057ee80d6afdf5611468d5551c5d9e5125b93e2e4cd50a54235d9be6"
+      "bytes": 894,
+      "sha256": "a73dd35ba73490d4bec804e3a6d7e41b3f7d92030899b1b8c5744095e41e509e"
     },
     {
       "path": "DEPENDENCIES.json",
@@ -50,18 +50,18 @@
     },
     {
       "path": "DISTRIBUTION-TERMS.md",
-      "bytes": 3913,
-      "sha256": "a09076a0a5794f456a159aace2cbf39ad0cf28fd92770974b6f620ed08ddcdce"
+      "bytes": 2501,
+      "sha256": "26179b8aeeb87f44c71308544d65230b787acc5bbf816e4e1eccac3adda92f4a"
     },
     {
       "path": "README.md",
-      "bytes": 8577,
-      "sha256": "5f472db12e3a62dfda4cadd051edb97bc891f0781ad356b74271c16a26beaac1"
+      "bytes": 1193,
+      "sha256": "f9d6f319007463aecc8e06ba23c7433203408449198c14947109b70eaa9c8524"
     },
     {
       "path": "START-HERE.md",
-      "bytes": 3397,
-      "sha256": "103f1b7883d4921a58c3fefb89f1a422d6842ef09fe8feb9b08aa2925a95ec64"
+      "bytes": 1169,
+      "sha256": "c5c3671564db3b28452ccb53d95e50e831795c04c76a17a4f74a44ad4c44809c"
     },
     {
       "path": "THIRD-PARTY-NOTICES.md",
