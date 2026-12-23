@@ -1,0 +1,22 @@
+{
+  "name": "deliver-release-notes",
+  "repo": "product-on-purpose/pm-skills",
+  "source_url": "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-release-notes/SKILL.md",
+  "raw_url": "https://raw.githubusercontent.com/product-on-purpose/pm-skills/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-release-notes/SKILL.md",
+  "source_ref": "1cef1a9eae10017389863d51e289e0ae41e17fcb",
+  "source_path": "skills/deliver-release-notes/SKILL.md",
+  "git_blob_sha": "8b6e296c6e0a9ff1e6b0bc6187d84f2a34dca64f",
+  "raw_response_sha256": "63d3337284e8e2e6657f07655d7822f7a8a8cb7578ccf420349d9da23615246f",
+  "retrieved_at": "2026-11-05T17:36:18.921427+00:00",
+  "same_as_local": false,
+  "distribution": "Portable adapted edition within project-orchestrator 0.4.3; original source coordinates and historical local hashes retained, not a byte-preserving upstream/local copy.",
+  "local_skill_sha256": "f3e11fc15dbf0eb06da1723f3c77570531e461ec235f55703ca2ee3d96ac2192",
+  "portable_changes": [
+    "2026-11-09: Agent Skills metadata normalized without changing author/source attribution; client-specific requirements made conditional where needed; changed files: SKILL.md, references/EXAMPLE.md"
+  ],
+  "license": "Apache-2.0",
+  "license_text_status": "Full source license preserved at package_root/legal/LICENSE-pm-skills-Apache-2.0.txt; also see package_root/THIRD-PARTY-NOTICES.md and DISTRIBUTION-TERMS.md. Historical source coordinates do not imply unmodified distribution.",
+  "installation": "Only on explicit recipient deployment; install missing skills after supported security checks, preserve existing skills; never execute bundled examples or scripts as deployment.",
+  "portable_skill_sha256": "f56801a8fa7ffc21eff534ae5f5a5a5ef95ea4739ea805493b4ceef995f771ba",
+  "portable_edition": "project-orchestrator-0.4.3"
+}

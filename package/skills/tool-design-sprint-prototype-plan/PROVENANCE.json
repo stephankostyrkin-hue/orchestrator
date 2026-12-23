@@ -1,0 +1,22 @@
+{
+  "name": "tool-design-sprint-prototype-plan",
+  "repo": "product-on-purpose/pm-skills",
+  "source_url": "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/tool-design-sprint-prototype-plan/SKILL.md",
+  "raw_url": "https://raw.githubusercontent.com/product-on-purpose/pm-skills/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/tool-design-sprint-prototype-plan/SKILL.md",
+  "source_ref": "1cef1a9eae10017389863d51e289e0ae41e17fcb",
+  "source_path": "skills/tool-design-sprint-prototype-plan/SKILL.md",
+  "git_blob_sha": "21e76fdaa21782c936370017789434dc38bcff13",
+  "raw_response_sha256": "4d387d796ccde1711775bc48ab19b97fe1389621f0de421f43c24b2ae8e6e91f",
+  "retrieved_at": "2026-11-05T17:36:19.465942+00:00",
+  "same_as_local": false,
+  "distribution": "Portable adapted edition within project-orchestrator 0.4.3; original source coordinates and historical local hashes retained, not a byte-preserving upstream/local copy.",
+  "local_skill_sha256": "bcc3e4a5aa642e4ce8b153a33e96d80cf58bd0bacdec79a135f8a6993edee64f",
+  "portable_changes": [
+    "2026-11-09: Agent Skills metadata normalized without changing author/source attribution; client-specific requirements made conditional where needed; changed files: SKILL.md, references/EXAMPLE.md, references/TEMPLATE.md"
+  ],
+  "license": "Apache-2.0",
+  "license_text_status": "Full source license preserved at package_root/legal/LICENSE-pm-skills-Apache-2.0.txt; also see package_root/THIRD-PARTY-NOTICES.md and DISTRIBUTION-TERMS.md. Historical source coordinates do not imply unmodified distribution.",
+  "installation": "Only on explicit recipient deployment; install missing skills after supported security checks, preserve existing skills; never execute bundled examples or scripts as deployment.",
+  "portable_skill_sha256": "b96c431ea917b60979677e55335dabb706043ba2cde236681b9e718ba4c3e030",
+  "portable_edition": "project-orchestrator-0.4.3"
+}

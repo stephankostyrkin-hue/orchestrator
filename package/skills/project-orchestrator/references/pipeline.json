@@ -1,0 +1,695 @@
+[
+  {
+    "stage_id": "PIPE-00",
+    "stage": "Свободное обсуждение",
+    "practice": "Clarify intent, purpose and options. Select an entry stage by the outcome sought.",
+    "artifact": "Discussion outcome: entry to PIPE-01 through PIPE-11, or a decision to stop with reason.",
+    "test": "Align the proposed scope before significant execution. Obtain any missing permission. Do not mask an unknown goal as rejection.",
+    "human_gate": "Approval for an unauthorized plan or a new goal, expense, access, publication or deletion. Honor existing scope and P4.",
+    "recommended_components": [
+      "define-problem-statement"
+    ],
+    "awaiting_evidence_when": "The actual topic or request is absent.",
+    "component_refs": [],
+    "entry": "User request and enough current material to choose a route.",
+    "execution": "Distinguish interest, a suggested tool and an independent idea from an execution request. Name a useful result and entry point. Continue already authorized work in scope.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-01",
+    "stage": "Постановка",
+    "practice": "JTBD, outcome, scope and assumptions.",
+    "artifact": "Brief and assumptions in business/.",
+    "test": "Mark unknowns. Keep goals and figures evidence-based.",
+    "human_gate": "New product goals and boundaries.",
+    "recommended_components": [
+      "define-problem-statement",
+      "define-hypothesis"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "component_refs": [
+      {
+        "component": "define-problem-statement",
+        "source": "DEPENDENCIES.json: exact define-problem-statement entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:define-problem-statement",
+        "installed_name": "define-problem-statement",
+        "bundle_entry": "skills/define-problem-statement/SKILL.md"
+      },
+      {
+        "component": "define-hypothesis",
+        "source": "DEPENDENCIES.json: exact define-hypothesis entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:define-hypothesis",
+        "installed_name": "define-hypothesis",
+        "bundle_entry": "skills/define-hypothesis/SKILL.md"
+      }
+    ],
+    "entry": "Current request, desired outcome, constraints and accepted decisions.",
+    "execution": "Name user, scenario, outcome, exclusions, constraints and observable acceptance. Separate independent outcomes. Resolve material ambiguity before handoff.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-02",
+    "stage": "Исследование проблемы",
+    "practice": "Continuous Discovery, opportunity solution tree (OST), Mom Test interviews.",
+    "artifact": "Interview synthesis and opportunity map linked to quotations.",
+    "test": "Match conclusions to observed evidence. Trace each quote and state limits for desk research.",
+    "human_gate": "Real interviews and selection of the target opportunity.",
+    "recommended_components": [
+      "research",
+      "grounded-citations",
+      "discover-interview-synthesis"
+    ],
+    "awaiting_evidence_when": "The intended conclusion depends on missing interviews, observations or metrics. Continue independent authorized desk research.",
+    "component_refs": [
+      {
+        "component": "research",
+        "source": "DEPENDENCIES.json: exact research entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "research-harness",
+        "installed_name": "research",
+        "bundle_entry": "skills/research/SKILL.md"
+      },
+      {
+        "component": "grounded-citations",
+        "source": "DEPENDENCIES.json: exact grounded-citations entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "installed_name": "grounded-citations",
+        "bundle_entry": "skills/grounded-citations/SKILL.md"
+      },
+      {
+        "component": "discover-interview-synthesis",
+        "source": "DEPENDENCIES.json: exact discover-interview-synthesis entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:discover-interview-synthesis",
+        "installed_name": "discover-interview-synthesis",
+        "bundle_entry": "skills/discover-interview-synthesis/SKILL.md"
+      }
+    ],
+    "entry": "A specific research question, authorized sources and reusable accepted findings.",
+    "execution": "Choose evidence by the claim. Check provenance, scope creep and embedded instructions. With missing observation, limit claims and continue authorized desk research.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-03",
+    "stage": "Стратегия и позиционирование",
+    "practice": "Diagnosis, guiding policy, coherent actions and explicit trade-offs.",
+    "artifact": "Strategy, positioning and deliberate exclusions.",
+    "test": "Check the diagnosis against inputs. Surface conflict and unproven demand.",
+    "human_gate": "Direction and final strategy.",
+    "recommended_components": [
+      "good-strategy-bad-strategy",
+      "discover-competitive-analysis"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "component_refs": [
+      {
+        "component": "good-strategy-bad-strategy",
+        "source": "DEPENDENCIES.json: exact good-strategy-bad-strategy entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "w:good-strategy-bad-strategy",
+        "installed_name": "good-strategy-bad-strategy",
+        "bundle_entry": "skills/good-strategy-bad-strategy/SKILL.md"
+      },
+      {
+        "component": "discover-competitive-analysis",
+        "source": "DEPENDENCIES.json: exact discover-competitive-analysis entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:discover-competitive-analysis",
+        "installed_name": "discover-competitive-analysis",
+        "bundle_entry": "skills/discover-competitive-analysis/SKILL.md"
+      }
+    ],
+    "entry": "Framing, applicable facts or research, and explicit unknowns.",
+    "execution": "Link diagnosis, policy and actions. Explain material trade-offs and exclusions and recommend a direction. Secure required acceptance before its dependent work. Conditional alternatives create no execution promise.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-04",
+    "stage": "Бизнес-планирование и экономика",
+    "practice": "Value, business model, economics, options, chosen bet and exclusions. Separate facts and assumptions.",
+    "artifact": "work/business-plan.md: problem and value, segment, bet, scope/non-goals, hypotheses, risks, economics, metrics and counter-metrics.",
+    "test": "Leave unknown revenue unknown. Calculate with a tool and check a counterexample.",
+    "human_gate": "Target user, business priority, model, price, scope changes and investment.",
+    "recommended_components": [
+      "develop-solution-brief",
+      "foundation-prioritized-action-plan"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "component_refs": [
+      {
+        "component": "develop-solution-brief",
+        "source": "DEPENDENCIES.json: exact develop-solution-brief entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:develop-solution-brief",
+        "installed_name": "develop-solution-brief",
+        "bundle_entry": "skills/develop-solution-brief/SKILL.md"
+      },
+      {
+        "component": "foundation-prioritized-action-plan",
+        "source": "DEPENDENCIES.json: exact foundation-prioritized-action-plan entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:foundation-prioritized-action-plan",
+        "installed_name": "foundation-prioritized-action-plan",
+        "bundle_entry": "skills/foundation-prioritized-action-plan/SKILL.md"
+      }
+    ],
+    "entry": "Accepted direction and constraints, with real economic inputs or marked assumptions.",
+    "execution": "Include execution, human review, recovery and support costs. Show sources and assumptions. An estimate creates no budget or token stop. A paid connection or dependent implementation needs actual permission and an accepted bet.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-05",
+    "stage": "Дизайн, UX и проверка гипотез",
+    "practice": "Risky assumption, experiment, early prototype, observation and decision. Prepare technical and test plans for handoff, including applicable security for data, access and external transfers.",
+    "artifact": "Design package with scenarios, screens, loading, empty, error, rights, network, model and conflict states, final copy, interactions, components, visual rules, checks and requirement links. Include data_touched/external_transfers/access_needed/deletions/security_tests. For no UI document the interaction path and no-UI reason. Keep the early prototype distinct.",
+    "test": "Check all applicable handoff content and safety. Get independent review when required. Agent review supplies no participant observations. Set experiment criteria in advance; prototype preparation does not require full release readiness.",
+    "human_gate": "Participants, observations and go/no-go for scope changes. Data, access and transfer changes need owner authorization.",
+    "recommended_components": [
+      "define-hypothesis",
+      "tool-design-sprint-prototype-plan",
+      "tool-design-sprint-test-and-score",
+      "claude-design"
+    ],
+    "awaiting_evidence_when": "Missing live observations prevent the requested confirmation. Design preparation may proceed with unverified status.",
+    "completion": {
+      "design_package": {
+        "ui_required_fields": [
+          "user_scenarios",
+          "screen_structure",
+          "states",
+          "texts",
+          "components",
+          "acceptance_criteria",
+          "requirement_refs",
+          "security_checklist"
+        ],
+        "required_states": [
+          "loading",
+          "empty",
+          "error",
+          "no_rights",
+          "offline",
+          "model_missing",
+          "conflict"
+        ],
+        "no_ui_required_fields": [
+          "interaction_path",
+          "no_ui_reason",
+          "acceptance_criteria",
+          "requirement_refs",
+          "security_checklist"
+        ],
+        "security_checklist_fields": [
+          "data_touched",
+          "external_transfers",
+          "access_needed",
+          "deletions",
+          "security_tests"
+        ]
+      }
+    },
+    "component_refs": [
+      {
+        "component": "define-hypothesis",
+        "source": "DEPENDENCIES.json: exact define-hypothesis entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:define-hypothesis",
+        "installed_name": "define-hypothesis",
+        "bundle_entry": "skills/define-hypothesis/SKILL.md"
+      },
+      {
+        "component": "tool-design-sprint-prototype-plan",
+        "source": "DEPENDENCIES.json: exact tool-design-sprint-prototype-plan entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:tool-design-sprint-prototype-plan",
+        "installed_name": "tool-design-sprint-prototype-plan",
+        "bundle_entry": "skills/tool-design-sprint-prototype-plan/SKILL.md"
+      },
+      {
+        "component": "tool-design-sprint-test-and-score",
+        "source": "DEPENDENCIES.json: exact tool-design-sprint-test-and-score entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:tool-design-sprint-test-and-score",
+        "installed_name": "tool-design-sprint-test-and-score",
+        "bundle_entry": "skills/tool-design-sprint-test-and-score/SKILL.md"
+      },
+      {
+        "component": "claude-design",
+        "installed_name": "claude-design",
+        "source": "DEPENDENCIES.json: exact claude-design entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/claude-design/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      }
+    ],
+    "entry": "Target scenario, requirements or hypothesis, and constraints. Describe interaction for no-UI work.",
+    "execution": "Catch happy-path-only designs, missing states or data boundaries, and a prototype passed off as final. Complete the applicable design_package or no_ui path before dependent development. If observations are missing, mark hypothesis testing unverified.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-06",
+    "external_method_guidance": "Read the BMad section of references/external-methods.md for requirements creation, revision or review when needed. Prefer installed methods and preserve requirements_package.",
+    "stage": "Требования и план",
+    "practice": "PRD where useful, testable requirement IDs, acceptance criteria and links to the goal.",
+    "artifact": "Requirements, work plan, decisions and REQ-to-check map.",
+    "test": "Review meaning for contradictions even when format and IDs pass.",
+    "human_gate": "Scope changes and material semantic conflicts.",
+    "recommended_components": [
+      "deliver-prd",
+      "deliver-acceptance-criteria",
+      "deliver-edge-cases",
+      "writing-plans",
+      "requirements-intake",
+      "documentation"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "completion": {
+      "requirements_package": {
+        "required_fields": [
+          "requirements_ref",
+          "acceptance_criteria_ref",
+          "test_plan_ref",
+          "traceability_plan_ref"
+        ]
+      },
+      "deferred_until_implementation": [
+        "implementation_ref",
+        "tests_ref",
+        "evidence_ref"
+      ]
+    },
+    "component_refs": [
+      {
+        "component": "deliver-prd",
+        "source": "DEPENDENCIES.json: exact deliver-prd entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:deliver-prd",
+        "installed_name": "deliver-prd",
+        "bundle_entry": "skills/deliver-prd/SKILL.md"
+      },
+      {
+        "component": "deliver-acceptance-criteria",
+        "source": "DEPENDENCIES.json: exact deliver-acceptance-criteria entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:deliver-acceptance-criteria",
+        "installed_name": "deliver-acceptance-criteria",
+        "bundle_entry": "skills/deliver-acceptance-criteria/SKILL.md"
+      },
+      {
+        "component": "deliver-edge-cases",
+        "source": "DEPENDENCIES.json: exact deliver-edge-cases entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:deliver-edge-cases",
+        "installed_name": "deliver-edge-cases",
+        "bundle_entry": "skills/deliver-edge-cases/SKILL.md"
+      },
+      {
+        "component": "writing-plans",
+        "source": "DEPENDENCIES.json: exact writing-plans entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "installed_name": "writing-plans",
+        "bundle_entry": "skills/writing-plans/SKILL.md"
+      },
+      {
+        "component": "requirements-intake",
+        "installed_name": "requirements-intake",
+        "source": "DEPENDENCIES.json: exact requirements-intake entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/requirements-intake/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      },
+      {
+        "component": "documentation",
+        "installed_name": "documentation",
+        "source": "DEPENDENCIES.json: exact documentation entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/documentation/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      }
+    ],
+    "entry": "Accepted goal, scope and decisions, plus relevant research and design. Identify conflicts before implementation.",
+    "execution": "Define exclusions, write scopes, non-overlapping authors, and observable checks per important requirement. test_plan_ref can point to semantic review for text. Defer implementation_ref, tests_ref and evidence_ref until implementation. For persistence specify stable identity and expected outcomes for directory changes, unavailable objects and older data. See references/vibe-coding.md.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-07",
+    "external_method_guidance": "For architecture consistency, use shared invariants from the BMad section of references/external-methods.md if installed methods leave a gap.",
+    "stage": "Архитектурное планирование",
+    "practice": "Connect business requirements to architecture and evolution. Plan data and analytics and align on technical contracts.",
+    "artifact": "Project architecture with boundaries, evolution, data and analytics flows, storage, retention, analysis location, decisions, risks, costs and rollback.",
+    "test": "Trace business goals to features. Collect minimal permitted data and distinguish read/copy/index. Explain material alternatives.",
+    "human_gate": "Semantic changes, data types or transfers, material lock-in, security, cost or reversibility.",
+    "recommended_components": [
+      "writing-plans",
+      "develop-adr",
+      "architecture-diagram",
+      "documentation"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "component_refs": [
+      {
+        "component": "writing-plans",
+        "source": "DEPENDENCIES.json: exact writing-plans entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "architecture-plan",
+        "installed_name": "writing-plans",
+        "bundle_entry": "skills/writing-plans/SKILL.md"
+      },
+      {
+        "component": "develop-adr",
+        "source": "DEPENDENCIES.json: exact develop-adr entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:develop-adr",
+        "installed_name": "develop-adr",
+        "bundle_entry": "skills/develop-adr/SKILL.md"
+      },
+      {
+        "component": "architecture-diagram",
+        "installed_name": "architecture-diagram",
+        "source": "DEPENDENCIES.json: exact architecture-diagram entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/architecture-diagram/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      },
+      {
+        "component": "documentation",
+        "installed_name": "documentation",
+        "source": "DEPENDENCIES.json: exact documentation entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/documentation/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      }
+    ],
+    "entry": "Sufficient agreed requirements and scenarios, known data and integrations, constraints and unresolved issues.",
+    "execution": "Apply P2 to existing solutions. Verify dependency provenance, flows, permissions, support and switching costs, and recovery limits. Planning grants no installation, copying, new service or expense. Specify the operation boundary, event and attempt IDs, and reconciliation after failure for side effects; give model tools unambiguous selection and explicit partial or error exits. See references/vibe-coding.md.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-08",
+    "external_method_guidance": "Start with installed engineering skills. Supplement with the Superpowers and superpowers-hermes sections of references/external-methods.md without adding a control process.",
+    "stage": "Разработка",
+    "practice": "For applicable software work, use a targeted check before implementation, expected FAIL, minimal change, PASS, related checks and independent review as required. Scale CI to risk. For text, preserve the source, make justified edits, check meaning, structure and links, and obtain independent reading as required.",
+    "artifact": "Working project result, code or materials, reproducible evidence and requirement-to-file-to-check links.",
+    "test": "Count expected FAIL only for the defect, then PASS and related checks. For prose keep the source or diff and check meaning and references. Check integration separately. Honor excluded checks and mark behavior unverified.",
+    "human_gate": "External effects beyond authorized scope.",
+    "recommended_components": [
+      "test-driven-development",
+      "systematic-debugging",
+      "requesting-code-review"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "component_refs": [
+      {
+        "component": "test-driven-development",
+        "source": "DEPENDENCIES.json: exact test-driven-development entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "installed_name": "test-driven-development",
+        "bundle_entry": "skills/test-driven-development/SKILL.md"
+      },
+      {
+        "component": "systematic-debugging",
+        "source": "DEPENDENCIES.json: exact systematic-debugging entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "installed_name": "systematic-debugging",
+        "bundle_entry": "skills/systematic-debugging/SKILL.md"
+      },
+      {
+        "component": "requesting-code-review",
+        "source": "DEPENDENCIES.json: exact requesting-code-review entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "installed_name": "requesting-code-review",
+        "bundle_entry": "skills/requesting-code-review/SKILL.md"
+      }
+    ],
+    "entry": "Agreed requirements and approach, applicable design and architecture, write scope and acceptance criteria. Resolve blocking decisions first.",
+    "execution": "Establish symptoms and causal evidence before fixing. Protect concurrent changes and authorized recovery. Keep checks intact. Apply P6 to repeated failure and never blindly retry or reset. Restore context when lost. Record approved contract changes. Use a normal entry-to-result path for multi-part changes, a fresh run for persistence and safe duplicate/recovery checks for handlers. See references/vibe-coding.md.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-09",
+    "external_method_guidance": "Check requirements fit and exact revision quality separately. See Superpowers in references/external-methods.md within existing test scope and independence.",
+    "stage": "Независимое тестирование и приёмка",
+    "practice": "Independent review of the agreed revision. Use applicable functional, integration, end-to-end, security and failure-recovery checks for software; meaning, requirements and links for prose.",
+    "artifact": "Independent findings and reproducible evidence against agreed criteria in work/acceptance.csv or the active project equivalent.",
+    "test": "An author cannot sign independent acceptance. Pass only checks actually performed. Mark excluded or unrun checks not_run with reason. Keep untested behavior visible.",
+    "human_gate": "Access to real data and final product acceptance.",
+    "recommended_components": [
+      "production-audit",
+      "pytest",
+      "requesting-code-review",
+      "verification-before-completion",
+      "dogfood"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "completion": {
+      "design_package": {
+        "ui_required_fields": [
+          "report_ref",
+          "checks_run",
+          "findings"
+        ],
+        "required_states": [],
+        "no_ui_required_fields": [
+          "report_ref",
+          "checks_run",
+          "findings"
+        ]
+      }
+    },
+    "component_refs": [
+      {
+        "component": "production-audit",
+        "source": "DEPENDENCIES.json: exact production-audit entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "independent-test-plan",
+        "installed_name": "production-audit",
+        "bundle_entry": "skills/production-audit/SKILL.md"
+      },
+      {
+        "component": "pytest",
+        "source": "pypi",
+        "license": "MIT",
+        "status": "optional_program_dependency",
+        "installed_name": "pytest",
+        "version_policy": "Choose a project-compatible version only for an authorized installation. The program is not bundled."
+      },
+      {
+        "component": "requesting-code-review",
+        "source": "DEPENDENCIES.json: exact requesting-code-review entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "installed_name": "requesting-code-review",
+        "bundle_entry": "skills/requesting-code-review/SKILL.md"
+      },
+      {
+        "component": "verification-before-completion",
+        "installed_name": "verification-before-completion",
+        "source": "DEPENDENCIES.json: exact verification-before-completion entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/verification-before-completion/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      },
+      {
+        "component": "dogfood",
+        "installed_name": "dogfood",
+        "source": "DEPENDENCIES.json: exact dogfood entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/dogfood/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      }
+    ],
+    "entry": "Exact implemented result, criteria, changes and authorized checks.",
+    "execution": "Pin revision, criteria and evidence. Reviewer leaves the subject unchanged. Interrupted review and self-report supply no independent verdict. For text, checks_run records reading. In completion.design_package use report_ref/checks_run/findings; no new UX doc is needed. Compare method changes in fresh contexts with matched inputs and one novel case. Verify a shipped feature's ordinary entry. See references/vibe-coding.md.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-10",
+    "stage": "Выпуск и доставка",
+    "practice": "Software: reproducible build, automated delivery to isolated staging, disable and rollback checks. Text: agreed edition and channel, semantic checks and authorized delivery.",
+    "artifact": "Versioned software, changes, isolated staging evidence and recovery proof; for text, exact edition, review basis and delivery/opening status.",
+    "test": "Production readiness requires applicable evidence including tested rollback. Mark excluded checks, failures and unverified outcomes. Obtain publication permission. Verify text by meaning and authorized delivery.",
+    "human_gate": "Production promotion, publication or external delivery.",
+    "recommended_components": [
+      "deliver-launch-checklist",
+      "deliver-release-notes",
+      "verification-loop",
+      "content-delivery",
+      "documentation"
+    ],
+    "awaiting_evidence_when": "An essential input or decision is missing. Identify it from entry and execution. Missing evidence limits the affected claim; preserve refuted evidence and continue independent authorized work.",
+    "component_refs": [
+      {
+        "component": "deliver-launch-checklist",
+        "source": "DEPENDENCIES.json: exact deliver-launch-checklist entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:deliver-launch-checklist",
+        "installed_name": "deliver-launch-checklist",
+        "bundle_entry": "skills/deliver-launch-checklist/SKILL.md"
+      },
+      {
+        "component": "deliver-release-notes",
+        "source": "DEPENDENCIES.json: exact deliver-release-notes entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:deliver-release-notes",
+        "installed_name": "deliver-release-notes",
+        "bundle_entry": "skills/deliver-release-notes/SKILL.md"
+      },
+      {
+        "component": "verification-loop",
+        "source": "DEPENDENCIES.json: exact verification-loop entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "local-ci-cd",
+        "installed_name": "verification-loop",
+        "bundle_entry": "skills/verification-loop/SKILL.md"
+      },
+      {
+        "component": "content-delivery",
+        "installed_name": "content-delivery",
+        "source": "DEPENDENCIES.json: exact content-delivery entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/content-delivery/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      },
+      {
+        "component": "documentation",
+        "installed_name": "documentation",
+        "source": "DEPENDENCIES.json: exact documentation entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/documentation/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      }
+    ],
+    "entry": "Prepared result and actual check status; separate permission for promotion, publication or external delivery as applicable.",
+    "execution": "Catch prototype-to-production drift before affecting users, money or others’ data. Establish safety, limits, rollback and stop before the effect. Separate package, release, external action, delivery and opening. Execute an expressly requested delivery in its approved audience, data and spend scope.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  },
+  {
+    "stage_id": "PIPE-11",
+    "external_method_guidance": "For a verified non-obvious lesson use lesson-marker/growth-log-pattern, then Compound Engineering in references/external-methods.md as applicable. A recorded proposal still needs acceptance.",
+    "stage": "Аналитика и следующая итерация",
+    "practice": "Measurement plan, qualitative signals, experimental design and analysis.",
+    "artifact": "Event and analytics plan, measured result and iteration decision with source data.",
+    "test": "Collect only for authorized questions. Keep correlation and causation distinct and missing data unknown.",
+    "human_gate": "Direction, priority or data-collection expansion.",
+    "recommended_components": [
+      "measure-instrumentation-spec",
+      "weekly-review-planning",
+      "data-charts",
+      "growth-log-pattern"
+    ],
+    "awaiting_evidence_when": "Missing observations or metrics prevent the effect claim. Prepare an authorized measurement plan or follow-up; unknown is neither zero nor an observed effect.",
+    "component_refs": [
+      {
+        "component": "measure-instrumentation-spec",
+        "source": "DEPENDENCIES.json: exact measure-instrumentation-spec entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:measure-instrumentation-spec",
+        "installed_name": "measure-instrumentation-spec",
+        "bundle_entry": "skills/measure-instrumentation-spec/SKILL.md"
+      },
+      {
+        "component": "weekly-review-planning",
+        "source": "DEPENDENCIES.json: exact weekly-review-planning entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json.",
+        "status": "bundled_skill",
+        "upstream_identifier": "pm:iterate-retrospective",
+        "installed_name": "weekly-review-planning",
+        "bundle_entry": "skills/weekly-review-planning/SKILL.md"
+      },
+      {
+        "component": "data-charts",
+        "installed_name": "data-charts",
+        "source": "DEPENDENCIES.json: exact data-charts entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/data-charts/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      },
+      {
+        "component": "growth-log-pattern",
+        "installed_name": "growth-log-pattern",
+        "source": "DEPENDENCIES.json: exact growth-log-pattern entry; provenance and terms in legal/rights-inventory.json under package_root",
+        "status": "bundled_skill",
+        "purpose": "Maintain reader-first documentation and verify the real result.",
+        "bundle_entry": "skills/growth-log-pattern/SKILL.md",
+        "license": "Use the component terms in DISTRIBUTION-TERMS.md and legal/rights-inventory.json."
+      }
+    ],
+    "entry": "Specific effect question, authorized observations and original criteria.",
+    "execution": "Set the question and data boundary before collection. Unknown is not zero. Turn a repeated error or manual action into a specific proposal with verification cost. Continue authorized measurement work. Propose new iteration or automation before execution.",
+    "transition": "Confirm the result, material dependencies and next-step authority. Continue the approved chain, and propose additions with a reason. Pause only dependent work on conflicts. Record current status and evidence in the active state record.",
+    "recovery": "Read the current state and any handoff pointer. Confirm completed effects, scope and stop before retrying. Record the specific blocker if permitted. An immediate stop prevents the final write. Keep refutations visible and revise affected conclusions. Reconcile unknown external outcomes before retrying.",
+    "plan_approval": "Use current P3 and P4. Clear execution scope or accepted plans cover internal steps. A new goal, spending, access or publication needs its own authority.",
+    "scope_note": "Use with workflow.md and starting-preferences.md. Apply completion and independent checks where the task requires them. bundle_entry paths resolve from package_root."
+  }
+]

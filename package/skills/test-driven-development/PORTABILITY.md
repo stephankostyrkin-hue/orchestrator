@@ -1,0 +1,11 @@
+# Portable local edition: test-driven-development
+
+Source: installed local edition, SHA-256 ceb18d04fbc23e2f91171d0826647cf575bedf052fa5457f9837c6327f2d7b4a. Original author metadata is retained. Upstream attribution: obra/superpowers, skills/test-driven-development/SKILL.md (source provenance is described in the retained distribution at `package_root/THIRD-PARTY-NOTICES.md`, section Superpowers; read full terms at `package_root/legal/MIT-superpowers.txt` and `package_root/DISTRIBUTION-TERMS.md`. `package_root` is the explicitly recorded stable package directory, not a relative climb from the installed skill); upstream copyright and MIT terms are retained in LICENSE.upstream. MorAlekss attribution in requesting-code-review is retained. This is not a substitution with latest upstream.
+
+The complete local procedure is retained, with generalized owner wording, explicit public project-orchestrator permission/handoff boundaries and no automatic commit in the TDD delegation example. Unsupported universal debugging performance statistics were removed. The feature-reconciliation application is included where referenced. No private project cases, paths, registry or global settings are included.
+
+Deploy only on the recipient's explicit deployment request through the supported skill mechanism and its security checks/confirmations. Install only missing skills in the active profile; preserve existing same-named editions and ask before replacement. Ordinary folder format, no custom installer. Installation does not authorize examples or scripts to execute. Safe updating preserves the previous edition. Disable/remove only the installed skill folder on explicit request, without altering safety settings.
+
+First use: ask the agent to read this skill for an authorized project task and state its scope before applying the procedure. No installation, discovery or behavior test was performed here.
+
+License boundary: the first three local skills declare MIT in their preserved metadata. verification-before-completion does not declare a license for its local additions. LICENSE.upstream covers the identified upstream material, not a newly assigned blanket license for unidentified additions or the parent distribution. Resolve that local-addition distribution question before claiming unrestricted public redistribution.

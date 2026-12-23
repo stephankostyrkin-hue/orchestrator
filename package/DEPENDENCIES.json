@@ -1,0 +1,707 @@
+{
+  "schema_version": 2,
+  "main_skill": {
+    "name": "project-orchestrator",
+    "bundled_path": "skills/project-orchestrator",
+    "portable_skill_sha256": "15897dbcb299a0c488998b4605df9d671344457c2a4688a21519da3be08f74fe"
+  },
+  "dependency_count": 43,
+  "stage_skill_count": 34,
+  "additional_cross_cutting_count": 8,
+  "deployment": {
+    "explicit_user_command_required": true,
+    "install_all_missing_listed": false,
+    "preserve_existing": true,
+    "execute_bundled_code": false,
+    "install_runtime_packages": false,
+    "change_configuration": false,
+    "native_security_checks_required": true,
+    "package_root_must_be_preserved": true,
+    "activation_is_separate_from_installation": true,
+    "install_missing_from_selected_profile_only": true,
+    "allow_named_full_methods": true,
+    "implicit_developer_tools": false
+  },
+  "skills": [
+    {
+      "name": "agent-fanout-research",
+      "bundled_path": "skills/agent-fanout-research",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "a871c8aa03bddbce3d1a8b1ec3d3a7cd8997aa39549f799f9dbdebf768bf5505",
+      "portable_skill_sha256": "554e77327c240cf54361d098f29fd7e1c6fb3bf3b29e7f033c44f5dadd42aa9b",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "architecture-diagram",
+      "bundled_path": "skills/architecture-diagram",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "6fe56cb8e159fb4c791dad821b3748d98fe2473e538f02f0c0d4efc45f1418a7",
+      "portable_skill_sha256": "9de22869b87d8e2579cbd00e995b26146e2a81be593efacfda9458f9e5ea7b6e",
+      "public_origins": [
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/creative/architecture-diagram/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "baoyu-infographic",
+      "bundled_path": "skills/baoyu-infographic",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "3cd3144429775b23f4f56558a49f996e01c07348ca9d2152a4080265b4dd74f2",
+      "portable_skill_sha256": "e40ca2e47f0f0e5df9d8da86403ac17e2008fc365178eab5ee8fac71b1649aee",
+      "public_origins": [
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/creative/baoyu-infographic/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "claude-design",
+      "bundled_path": "skills/claude-design",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "9157a4d20227a913bdb186eb24e073e77e5addb7300de4d02cead6938eac5645",
+      "portable_skill_sha256": "ad68a006b8c0d0a4b235f080af9b194c967237dc261be13c42988f3dc5901427",
+      "public_origins": [
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/creative/claude-design/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    },
+    {
+      "name": "content-delivery",
+      "bundled_path": "skills/content-delivery",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "df2ff236f217b911e29d9b0ddf28b215ddd53fcf689396fa20790005113197a0",
+      "portable_skill_sha256": "a07bf45eb8cf954736ff3246a27e070bce4a2419d39eda52af3a419b14b10784",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "data-charts",
+      "bundled_path": "skills/data-charts",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "30e5ac63d7c19480669bb69b0bb44e021e7fdf61787d50a2eff52599388279c7",
+      "portable_skill_sha256": "bac981f8505326f52928545e528313547701c6c25299069b69524457d0dd4c90",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "define-hypothesis",
+      "bundled_path": "skills/define-hypothesis",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "25e9d04e4107f6ea48a66fdf511b4923c27117bd230f30760a0fa0b57bed766a",
+      "portable_skill_sha256": "79cb333b34a7f63ee2ad284bb31d9c8887c6399352ae2e838d3c07efb8861c99",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/define-hypothesis/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "define-problem-statement",
+      "bundled_path": "skills/define-problem-statement",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "0e5dbbad5fc8fd0aa9bde7d6bfccde250bca7133996b4b268e6532a0979244dd",
+      "portable_skill_sha256": "34c15cdcbe6fee833bff9dfe74bb9c4fb7e1e195fbeccb6864fb36487f66cfc1",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/define-problem-statement/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "deliver-acceptance-criteria",
+      "bundled_path": "skills/deliver-acceptance-criteria",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "873a1f79e70c724e4acdf0672413ba003e5a3151b86a4b9ead783a9b6acd6d4b",
+      "portable_skill_sha256": "3177b46f9b67cef77dd679dcb0fd07b64c95f24b6aa7f1915036313c996e8b6a",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-acceptance-criteria/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "deliver-edge-cases",
+      "bundled_path": "skills/deliver-edge-cases",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "d75a2282973d761004bba2a9148ca0c629ce7cb7e87ea44c021d2955684edb4e",
+      "portable_skill_sha256": "2561bff95e400bb981a7719bdf263b84527d41e7c7f9d854140cdc39fc3924e7",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-edge-cases/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "deliver-launch-checklist",
+      "bundled_path": "skills/deliver-launch-checklist",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "d1885b0cb105a3b994a165c891214ef778b6b569bb097bebef4484f3b120661e",
+      "portable_skill_sha256": "d08b1c791d11becfa2b2050a9c923a97276cf4ff980c3b1a6d692a3e4c88e6c7",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-launch-checklist/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "deliver-prd",
+      "bundled_path": "skills/deliver-prd",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "f2d0c8fc01b1b53ca1e34077b96cf369e889f0b279fe390299a72f8da5c63ed1",
+      "portable_skill_sha256": "50ed536fe5105c56655889defc458c1be6e154d5a1e7aff36e62cee89afe79d4",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-prd/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "deliver-release-notes",
+      "bundled_path": "skills/deliver-release-notes",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "f3e11fc15dbf0eb06da1723f3c77570531e461ec235f55703ca2ee3d96ac2192",
+      "portable_skill_sha256": "f56801a8fa7ffc21eff534ae5f5a5a5ef95ea4739ea805493b4ceef995f771ba",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/deliver-release-notes/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "develop-adr",
+      "bundled_path": "skills/develop-adr",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "895b1c4ae9be94af43dc4b6f72328b67403142896ee14b41e3b1dabb25fbb371",
+      "portable_skill_sha256": "6aa0ee764a13d264f88ebaa0de30c48058b46feefb26ea81707f779e7acf1ae0",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/develop-adr/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "develop-solution-brief",
+      "bundled_path": "skills/develop-solution-brief",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "40ada4d8e1e8bf985bb83616835e8a9ab7eaa15d6364af7b714f394bcdf396bb",
+      "portable_skill_sha256": "47d678938c78ba1b0506fe5f7e4541b3f6b89c8c4e3e62f8252d9e30730ed2b1",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/develop-solution-brief/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "discover-competitive-analysis",
+      "bundled_path": "skills/discover-competitive-analysis",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "1a8e08b64be8ae680b9147b7f0839ef4d73e504315de08c1b30fd605efad472c",
+      "portable_skill_sha256": "6451bbe04875b0b9a891da2d865bd1e936723bd32e5b73621ac1e8bcf4081f3d",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/discover-competitive-analysis/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "discover-interview-synthesis",
+      "bundled_path": "skills/discover-interview-synthesis",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "10da2b5827b4be94109c367d9f69db735f983e1da9158525259339924a4e04f4",
+      "portable_skill_sha256": "c9daeb829a0537f12db77a5a42c7cd9135864e749ebfed6d2c45cdfaca8f6cf7",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/discover-interview-synthesis/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "documentation",
+      "bundled_path": "skills/documentation",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50",
+      "portable_skill_sha256": "961d84fbca06e82e57d76348eeb468f89e4b5f3df219dac430f23114cadff075",
+      "public_origins": [
+        "https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/documentation/SKILL.md"
+      ],
+      "declared_license": null,
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "dogfood",
+      "bundled_path": "skills/dogfood",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "1b2793734493dbc624a1d1f1c0667cb510e191fa79b1c740d866706550190560",
+      "portable_skill_sha256": "ebaf10bd646b36eab0cc026fcb2e4ac462e128958fe57f980875b8de4ceb144e",
+      "public_origins": [
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/software-development/dogfood/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "foundation-prioritized-action-plan",
+      "bundled_path": "skills/foundation-prioritized-action-plan",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "51dd75451defe93a76b71349bc71a0f96b002084544c4aa6a988d56717c13935",
+      "portable_skill_sha256": "4588d59b8a06f9a2b34d783acfc3967135a4698e95c9281af52e900cad583155",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/foundation-prioritized-action-plan/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "good-strategy-bad-strategy",
+      "bundled_path": "skills/good-strategy-bad-strategy",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "7adebf248a5aa40ef6bc34d3f379a9cd22663b8ca8086fc350c95cee6d4d2035",
+      "portable_skill_sha256": "58d202a26bd344b490261d74b704219c43208d1f4738700d9e52f51c47856e37",
+      "public_origins": [
+        "https://github.com/wondelai/skills/blob/c172996495bed0fcd26896a9416b2093fd7073f0/good-strategy-bad-strategy/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "grounded-citations",
+      "bundled_path": "skills/grounded-citations",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "131c1a3fa0953d8977ceb012e7c77157c01e015c992d7667593ba2abb01e1f3c",
+      "portable_skill_sha256": "e59e3f58694b01ddf19e76fc96d876154517b8dc3ac72226beb85e9c6bb3092c",
+      "public_origins": [
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/research/grounded-citations/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "growth-log-pattern",
+      "bundled_path": "skills/growth-log-pattern",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "bf5c8757839847d1d026b1322a7da2999e43c3563f6add2f67671d42fcaca82c",
+      "portable_skill_sha256": "981581a91080953954d1b9e9e0c8ff19be2bb8c80a70f6e72ec022b135744172",
+      "public_origins": [
+        "https://github.com/affaan-m/everything-claude-code/blob/main/skills/growth-log/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "lesson-card",
+      "bundled_path": "skills/lesson-card",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "6b188bfc7cc5c3d2c5708f6574cc8351e9f478e0aa8b6c74a5b20dd650f07101",
+      "portable_skill_sha256": "6059f38daf01c7e85685f605dccc42d3ba4bb06cebc09d156c3ba28eca046208",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "lesson-marker",
+      "bundled_path": "skills/lesson-marker",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "cf3c2ed1dc44facc7f116e88b081be892c35e00d1e936b370d5145874a19f664",
+      "portable_skill_sha256": "43eb4f776bd87ae4c08c7b45c2769edf1677d59001edcfe2358bae3dc890156a",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "measure-instrumentation-spec",
+      "bundled_path": "skills/measure-instrumentation-spec",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "59e330e194e75f0d24c27a86a6a17ccfb90634973acb09721d4f628d95c4e957",
+      "portable_skill_sha256": "339bb252e6524626ae679e06976f97ed4f963aa6c29196328af1dacb42d757b1",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/measure-instrumentation-spec/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "orchestrator-editorial",
+      "bundled_path": "skills/orchestrator-editorial",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "d12c6e4d4d7b6b90894ce08b546b5a6b5757ca60337d48c16904ba768fcb400f",
+      "portable_skill_sha256": "9065666304f2159c302f54082f2b159b1da213128f66910acd0d61b927a49428",
+      "public_origins": [],
+      "declared_license": null,
+      "edition": "original_release_method",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "orchestrator-file-tools",
+      "bundled_path": "developer-tools/orchestrator-file-tools",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "a084899c9e2c66ff2670d7c2acacaeb29a9e9df50ac6174d62c5747bfe951ac1",
+      "portable_skill_sha256": "95504a0f20b0022a782b2178e52ab8887a5edbeb583734199edebe3a620758dc",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "developer-tools"
+    },
+    {
+      "name": "orchestrator-marketing",
+      "bundled_path": "skills/orchestrator-marketing",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "890ba44db6985bb9ba563582e6be2242e5ae17c6867c55b802e3022b1757e121",
+      "portable_skill_sha256": "1e5b75835fa57910ebcf71e59a81d5b80b90a3037ea0dc046d80731dcbb930c3",
+      "public_origins": [],
+      "declared_license": null,
+      "edition": "original_release_method",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "production-audit",
+      "bundled_path": "skills/production-audit",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "10838f3dfbbd8887d7f03efcef07bc64bd758ce73da0005e4fb13ea30babb723",
+      "portable_skill_sha256": "21767c254bbc817c0404ef14fee1fd541a097a9601edde1b26afd9f79c3e1a06",
+      "public_origins": [
+        "https://github.com/affaan-m/everything-claude-code/blob/main/skills/production-audit/SKILL.md"
+      ],
+      "declared_license": null,
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "project-handoff",
+      "bundled_path": "skills/project-handoff",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "9ade6a0ece71d2eaa528aca7c60d8a3c742982eeb94a4946280313ebb9c3e2c8",
+      "portable_skill_sha256": "77adb0f9b04203731ba2df539b05f44648f6b01fbf31391f81850769dd25a9e3",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "requesting-code-review",
+      "bundled_path": "skills/requesting-code-review",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "cb4de884f69b3ccfaa2dd242f72b2f599e7da2743abd60a35dbb97dbc2ce8658",
+      "portable_skill_sha256": "c380cb7da408eb468a3fccaef39f832c0db53925e980a73a406b715c753df8cc",
+      "public_origins": [
+        "https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    },
+    {
+      "name": "requirements-intake",
+      "bundled_path": "skills/requirements-intake",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "40ebd97c33890bd08d93955354208a354aeea1cbc5286b791a769271b4d49f27",
+      "portable_skill_sha256": "c321a6dbcdf4680b234537ce1bf8c5d46cc9d2359750ce85c791fd13e1a28d43",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "research",
+      "bundled_path": "skills/research",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "03b6305cf4c94e5ee43d00f07865364742569026036b809b17446e09607e4cc2",
+      "portable_skill_sha256": "df68d3ba880b9d2d09a82cdf9e4effbde07230f5741fee2c132eb91b510e986e",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "research-digest",
+      "bundled_path": "skills/research-digest",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "363ad7e4df467a960f897ab62154be32243d76e7ff9471bfbec2817fcc5390db",
+      "portable_skill_sha256": "ce6d57036b9b26e956f5fa67090c91a0f7f7f2e57c79387248b07c414ad2d975",
+      "public_origins": [],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "research-output"
+    },
+    {
+      "name": "systematic-debugging",
+      "bundled_path": "skills/systematic-debugging",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "fcbebbbcfc2aba5f8ea3f281e83f89bfc5ab00d42cab222bd5e0c879afe1599d",
+      "portable_skill_sha256": "1c0afaf4c0b4ee821f0b948fcded2f17849fabdab831b3616d6e2ea31a5d95fd",
+      "public_origins": [
+        "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    },
+    {
+      "name": "test-driven-development",
+      "bundled_path": "skills/test-driven-development",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "ceb18d04fbc23e2f91171d0826647cf575bedf052fa5457f9837c6327f2d7b4a",
+      "portable_skill_sha256": "98fd57434fd45017679e419eef404dcab045bbd2d5d69facbca2a952747ae049",
+      "public_origins": [
+        "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    },
+    {
+      "name": "tool-design-sprint-prototype-plan",
+      "bundled_path": "skills/tool-design-sprint-prototype-plan",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "bcc3e4a5aa642e4ce8b153a33e96d80cf58bd0bacdec79a135f8a6993edee64f",
+      "portable_skill_sha256": "b96c431ea917b60979677e55335dabb706043ba2cde236681b9e718ba4c3e030",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/tool-design-sprint-prototype-plan/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "tool-design-sprint-test-and-score",
+      "bundled_path": "skills/tool-design-sprint-test-and-score",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "73b33989bdc4ed9a5ab76a6e1c836eeb8b000efbe0d29fee6002c607aba3b6e5",
+      "portable_skill_sha256": "7a257a3f33f7b7903e3689fd458a2733dbb052fa2b014f480e9b9000d4a12fe8",
+      "public_origins": [
+        "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/tool-design-sprint-test-and-score/SKILL.md"
+      ],
+      "declared_license": "Apache-2.0",
+      "edition": "portable_author_adaptation",
+      "stage_group": "coordinator"
+    },
+    {
+      "name": "verification-before-completion",
+      "bundled_path": "skills/verification-before-completion",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "415b3ea2381c62e4f4463ae961913223a427452dcffbb1992213f4a1739f4bef",
+      "portable_skill_sha256": "88f8b081d8692a83b9c2bcf462e774b68e1b0e52fb8db9bfc4c8330b7446fefa",
+      "public_origins": [
+        "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md"
+      ],
+      "declared_license": null,
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    },
+    {
+      "name": "verification-loop",
+      "bundled_path": "skills/verification-loop",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "2f5f4f56d2fd7314ff8621c50fea95cea7419445b093fd79173aa99fdd93233e",
+      "portable_skill_sha256": "fa778983b81b6739f359391ee4d605932904bac914c8502091cb6096451ad85b",
+      "public_origins": [
+        "https://github.com/affaan-m/everything-claude-code/blob/main/skills/verification-loop/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "support-methods"
+    },
+    {
+      "name": "weekly-review-planning",
+      "bundled_path": "skills/weekly-review-planning",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "a689257facb937cfca9bc5507dd9e729f287f0cd3f6abbf73448eb25f73fbaab",
+      "portable_skill_sha256": "56957d438f826186612b20edc7f18d2400fbd24e3afdcc978ab30f32295d6ea9",
+      "public_origins": [
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/productivity/weekly-review-planning/SKILL.md"
+      ],
+      "declared_license": "MIT",
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    },
+    {
+      "name": "writing-plans",
+      "bundled_path": "skills/writing-plans",
+      "entry": "SKILL.md",
+      "installation": "opt_in_preserve_existing",
+      "source_skill_sha256": "7f5c8c5bbc1401b637ad18df32f4695b1fc0f4a1f11c0a54fc6f9c9f813ffa31",
+      "portable_skill_sha256": "6983525668d101815c46baba77f9c8d365b30ea23778134ff9642b5b4e2d7081",
+      "public_origins": [
+        "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md"
+      ],
+      "declared_license": null,
+      "edition": "portable_author_adaptation",
+      "stage_group": "engineering-design"
+    }
+  ],
+  "package_version": "0.5.0",
+  "profiles": {
+    "core": [
+      "project-orchestrator"
+    ],
+    "full": [
+      "project-orchestrator",
+      "agent-fanout-research",
+      "architecture-diagram",
+      "baoyu-infographic",
+      "claude-design",
+      "content-delivery",
+      "data-charts",
+      "define-hypothesis",
+      "define-problem-statement",
+      "deliver-acceptance-criteria",
+      "deliver-edge-cases",
+      "deliver-launch-checklist",
+      "deliver-prd",
+      "deliver-release-notes",
+      "develop-adr",
+      "develop-solution-brief",
+      "discover-competitive-analysis",
+      "discover-interview-synthesis",
+      "documentation",
+      "dogfood",
+      "foundation-prioritized-action-plan",
+      "good-strategy-bad-strategy",
+      "grounded-citations",
+      "growth-log-pattern",
+      "lesson-card",
+      "lesson-marker",
+      "measure-instrumentation-spec",
+      "orchestrator-editorial",
+      "orchestrator-marketing",
+      "production-audit",
+      "project-handoff",
+      "requesting-code-review",
+      "requirements-intake",
+      "research",
+      "research-digest",
+      "systematic-debugging",
+      "test-driven-development",
+      "tool-design-sprint-prototype-plan",
+      "tool-design-sprint-test-and-score",
+      "verification-before-completion",
+      "verification-loop",
+      "weekly-review-planning",
+      "writing-plans"
+    ],
+    "developer-tools": [
+      "orchestrator-file-tools"
+    ],
+    "all": [
+      "project-orchestrator",
+      "agent-fanout-research",
+      "architecture-diagram",
+      "baoyu-infographic",
+      "claude-design",
+      "content-delivery",
+      "data-charts",
+      "define-hypothesis",
+      "define-problem-statement",
+      "deliver-acceptance-criteria",
+      "deliver-edge-cases",
+      "deliver-launch-checklist",
+      "deliver-prd",
+      "deliver-release-notes",
+      "develop-adr",
+      "develop-solution-brief",
+      "discover-competitive-analysis",
+      "discover-interview-synthesis",
+      "documentation",
+      "dogfood",
+      "foundation-prioritized-action-plan",
+      "good-strategy-bad-strategy",
+      "grounded-citations",
+      "growth-log-pattern",
+      "lesson-card",
+      "lesson-marker",
+      "measure-instrumentation-spec",
+      "orchestrator-editorial",
+      "orchestrator-marketing",
+      "production-audit",
+      "project-handoff",
+      "requesting-code-review",
+      "requirements-intake",
+      "research",
+      "research-digest",
+      "systematic-debugging",
+      "test-driven-development",
+      "tool-design-sprint-prototype-plan",
+      "tool-design-sprint-test-and-score",
+      "verification-before-completion",
+      "verification-loop",
+      "weekly-review-planning",
+      "writing-plans",
+      "orchestrator-file-tools"
+    ]
+  },
+  "default_profile": "core",
+  "developer_skill_count": 1
+}

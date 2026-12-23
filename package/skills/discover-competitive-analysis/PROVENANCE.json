@@ -1,0 +1,22 @@
+{
+  "name": "discover-competitive-analysis",
+  "repo": "product-on-purpose/pm-skills",
+  "source_url": "https://github.com/product-on-purpose/pm-skills/blob/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/discover-competitive-analysis/SKILL.md",
+  "raw_url": "https://raw.githubusercontent.com/product-on-purpose/pm-skills/1cef1a9eae10017389863d51e289e0ae41e17fcb/skills/discover-competitive-analysis/SKILL.md",
+  "source_ref": "1cef1a9eae10017389863d51e289e0ae41e17fcb",
+  "source_path": "skills/discover-competitive-analysis/SKILL.md",
+  "git_blob_sha": "c1d301b3a64f3b912ad41575d49c6191233f73a6",
+  "raw_response_sha256": "52cd66c6adaf65468be033fe6e018e1c7641a1f57f25134eb97404158517f51a",
+  "retrieved_at": "2026-11-05T17:36:18.940984+00:00",
+  "same_as_local": false,
+  "distribution": "Portable adapted edition within project-orchestrator 0.4.3; original source coordinates and historical local hashes retained, not a byte-preserving upstream/local copy.",
+  "local_skill_sha256": "1a8e08b64be8ae680b9147b7f0839ef4d73e504315de08c1b30fd605efad472c",
+  "portable_changes": [
+    "2026-11-09: Agent Skills metadata normalized without changing author/source attribution; client-specific requirements made conditional where needed; changed files: SKILL.md"
+  ],
+  "license": "Apache-2.0",
+  "license_text_status": "Full source license preserved at package_root/legal/LICENSE-pm-skills-Apache-2.0.txt; also see package_root/THIRD-PARTY-NOTICES.md and DISTRIBUTION-TERMS.md. Historical source coordinates do not imply unmodified distribution.",
+  "installation": "Only on explicit recipient deployment; install missing skills after supported security checks, preserve existing skills; never execute bundled examples or scripts as deployment.",
+  "portable_skill_sha256": "6451bbe04875b0b9a891da2d865bd1e936723bd32e5b73621ac1e8bcf4081f3d",
+  "portable_edition": "project-orchestrator-0.4.3"
+}

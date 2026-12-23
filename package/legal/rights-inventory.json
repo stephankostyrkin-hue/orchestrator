@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "candidate_version_target": "0.5.0",
+  "inventory_subject": "44 skills across all selections, including a separate diagnostic skill with 5 file utilities and 1 trace checker",
+  "overall_license": null,
+  "overall_oss_grant": false,
+  "owner_decision_2026_11_08": "Public transfer and use are permitted only for the owner's own local materials and additions, without assigning a general OSS license. Third-party rights and unknown authorship are excluded.",
+  "counts": {
+    "skills": 44,
+    "utilities": 5,
+    "trace_checkers": 1
+  },
+  "license_files": {
+    "superpowers_mit": {
+      "path": "legal/MIT-superpowers.txt",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    "nous_research_mit": {
+      "path": "legal/MIT-nous-research.txt",
+      "revision": "tree a5f20c5c04d52dd92a55c01e58dcc004896b52c2"
+    },
+    "pm_skills_apache_2": {
+      "path": "legal/LICENSE-pm-skills-Apache-2.0.txt",
+      "sha256": "e5fe46f4634972731b752114e9992023e95e89e37c11713fdbee92dbc5141e85"
+    },
+    "wondelai_mit": {
+      "path": "legal/LICENSE-wondelai-skills.txt",
+      "sha256": "87c3c90f9e673a76b8ca81049b8fe30996b910a7a80140c3ed57a2ee922d2579"
+    },
+    "everything_claude_code_mit": {
+      "path": "legal/LICENSE-everything-claude-code.txt",
+      "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+    },
+    "anthropic_apache_source_file": {
+      "path": "legal/LICENSE-anthropic-knowledge-work-plugins.txt",
+      "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+      "note": "preserved verbatim including nonstandard tail after Apache-2.0 text"
+    },
+    "cocoon_mit": {
+      "path": "legal/LICENSE-cocoon-architecture-diagram.txt",
+      "sha256": "b9c8cd280ba143d733a73491e5bfa418f4b98a74d7700b81344a0981613126a1"
+    },
+    "baoyu_mit": {
+      "path": "legal/LICENSE-baoyu-skills.txt",
+      "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7"
+    }
+  },
+  "source_groups": [
+    {
+      "id": "local_editorial",
+      "origin": "local portable/editorial editions",
+      "revision": "candidate snapshot",
+      "license_status": "owner_grant_for_owner_rights_only_no_general_oss_license_unknown_authorship_excluded",
+      "components": [
+        "project-orchestrator",
+        "agent-fanout-research",
+        "content-delivery",
+        "data-charts",
+        "lesson-card",
+        "lesson-marker",
+        "orchestrator-file-tools",
+        "project-handoff",
+        "requirements-intake",
+        "research",
+        "research-digest"
+      ]
+    },
+    {
+      "id": "hermes_agent",
+      "origin": "NousResearch/hermes-agent",
+      "revision": "tree a5f20c5c04d52dd92a55c01e58dcc004896b52c2",
+      "license_status": "upstream_MIT_preserved_local_adaptations_separate",
+      "license_files": [
+        "legal/MIT-nous-research.txt",
+        "legal/LICENSE-cocoon-architecture-diagram.txt",
+        "legal/LICENSE-baoyu-skills.txt"
+      ],
+      "components": [
+        "architecture-diagram",
+        "baoyu-infographic",
+        "claude-design",
+        "dogfood",
+        "grounded-citations",
+        "weekly-review-planning"
+      ],
+      "primary_source_revisions": {
+        "architecture-diagram": "Cocoon-AI/architecture-diagram-generator@4b9087d55268c79a935105439dbcd37b630fc3f3",
+        "baoyu-infographic": "JimLiu/baoyu-skills@ca703c2d7c2c4399a1dc0cf82224f8551e05a96d"
+      }
+    },
+    {
+      "id": "pm_skills",
+      "origin": "product-on-purpose/pm-skills",
+      "revision": "1cef1a9eae10017389863d51e289e0ae41e17fcb",
+      "license_status": "Apache-2.0_full_source_license_preserved_notice_path_404_changes_disclosed",
+      "license_files": [
+        "legal/LICENSE-pm-skills-Apache-2.0.txt"
+      ],
+      "components": [
+        "define-hypothesis",
+        "define-problem-statement",
+        "deliver-acceptance-criteria",
+        "deliver-edge-cases",
+        "deliver-launch-checklist",
+        "deliver-prd",
+        "deliver-release-notes",
+        "develop-adr",
+        "develop-solution-brief",
+        "discover-competitive-analysis",
+        "discover-interview-synthesis",
+        "foundation-prioritized-action-plan",
+        "measure-instrumentation-spec",
+        "tool-design-sprint-prototype-plan",
+        "tool-design-sprint-test-and-score"
+      ]
+    },
+    {
+      "id": "superpowers",
+      "origin": "obra/superpowers",
+      "revision": "tree 22f0b463e7a5e579904dd6211a520321035526f7",
+      "license_status": "upstream_MIT_preserved_local_adaptations_separate",
+      "license_files": [
+        "legal/MIT-superpowers.txt"
+      ],
+      "components": [
+        "requesting-code-review",
+        "systematic-debugging",
+        "test-driven-development",
+        "verification-before-completion",
+        "writing-plans"
+      ]
+    },
+    {
+      "id": "everything_claude_code",
+      "origin": "affaan-m/everything-claude-code",
+      "revision": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license_status": "upstream_MIT_preserved_notice_path_404_local_adaptations_separate",
+      "license_files": [
+        "legal/LICENSE-everything-claude-code.txt"
+      ],
+      "components": [
+        "growth-log-pattern",
+        "production-audit",
+        "verification-loop"
+      ],
+      "skill_sha256": {
+        "growth-log": "1cfaf2a0bf341087bbeeb8db0dc7c5edd5bad241ce4d89df728d22f2c5c72809",
+        "production-audit": "3ab3dd8a364ee17566e9361f0ebed2aec3b3146ede44e1db0a72c5ceae1ca0a4",
+        "verification-loop": "9ee288d426660b0c785f534a003a4960fb4d8083a21302d8a4fd9b035b2edbb1"
+      }
+    },
+    {
+      "id": "anthropic_knowledge_work_plugins",
+      "origin": "anthropics/knowledge-work-plugins",
+      "revision": "e050c2ec856373787143d7057663a6ebd1277df3",
+      "license_status": "source_LICENSE_preserved_verbatim_notice_path_404_nonstandard_tail_disclosed",
+      "license_files": [
+        "legal/LICENSE-anthropic-knowledge-work-plugins.txt"
+      ],
+      "components": [
+        "documentation"
+      ],
+      "skill_sha256": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50"
+    },
+    {
+      "id": "wondelai_skills",
+      "origin": "wondelai/skills",
+      "revision": "c172996495bed0fcd26896a9416b2093fd7073f0",
+      "license_status": "upstream_MIT_preserved_notice_path_404",
+      "license_files": [
+        "legal/LICENSE-wondelai-skills.txt"
+      ],
+      "components": [
+        "good-strategy-bad-strategy"
+      ]
+    },
+    {
+      "id": "original_release_methods",
+      "origin": "Original methods written for project-orchestrator 0.4.4; no external text or code included",
+      "revision": "1.0.0",
+      "license_status": "No new OSS license; DISTRIBUTION-TERMS.md applies",
+      "components": [
+        "orchestrator-editorial",
+        "orchestrator-marketing"
+      ]
+    }
+  ],
+  "utilities": [
+    {
+      "name": "check_scenarios",
+      "path": "developer-tools/orchestrator-file-tools/scripts/check_scenarios.py",
+      "sha256": "d326de9a29611a0639ba5e3de86eb1d8d6d298e174c03864cda137322c6a2586",
+      "version": "0.1.1",
+      "status": "TARGETED_SYNTHETIC_CLI_CHECKS",
+      "rights_group": "local_editorial"
+    },
+    {
+      "name": "context_weight",
+      "path": "developer-tools/orchestrator-file-tools/scripts/context_weight.py",
+      "sha256": "3db12cba002d05b061bada0bad27e1d780a4b499575cffaf615993e81e5f17db",
+      "version": "0.1.1",
+      "status": "TARGETED_SYNTHETIC_CLI_CHECKS",
+      "rights_group": "local_editorial"
+    },
+    {
+      "name": "project_check",
+      "path": "developer-tools/orchestrator-file-tools/scripts/project_check.py",
+      "sha256": "2f9a994db49ea545f2775ee860bd7e26c624ddbc9524eabad7d7b6a2c4f13fb3",
+      "version": "0.1.1",
+      "status": "TARGETED_SYNTHETIC_CLI_CHECKS",
+      "rights_group": "local_editorial"
+    },
+    {
+      "name": "rule_duplicates",
+      "path": "developer-tools/orchestrator-file-tools/scripts/rule_duplicates.py",
+      "sha256": "72d0e6a8f350f33cc8bb04ed03011e7f0975ad9e0095e5103c044334ebfac4a1",
+      "version": "0.1.1",
+      "status": "TARGETED_SYNTHETIC_CLI_CHECKS",
+      "rights_group": "local_editorial"
+    },
+    {
+      "name": "template_update",
+      "path": "developer-tools/orchestrator-file-tools/scripts/template_update.py",
+      "sha256": "f2baa1981911549e64dabe660e2348fdd52bfce860518cc4f7548408612d2abd",
+      "version": "0.1.1",
+      "status": "TARGETED_SYNTHETIC_CLI_CHECKS",
+      "rights_group": "local_editorial"
+    }
+  ],
+  "notice_checks": {
+    "method": "HTTP GET of exact root NOTICE path",
+    "result": "404 for all six newly fetched public source revisions",
+    "meaning": "absence of that exact file only; license duties remain"
+  },
+  "component_map_note": "Every skill is listed exactly once. No personal filesystem paths are required to interpret this inventory.",
+  "remaining_caveat": "The owner grant applies only where the owner holds the relevant rights. Unknown authorship is not resolved by assumption. This inventory is not legal advice.",
+  "trace_checker": {
+    "name": "review_run",
+    "path": "developer-tools/orchestrator-file-tools/scripts/review_run.py",
+    "sha256": "88fd8668fcf392734def42abb2547d91e68b18837c561fbcb3160a3fe4701c58",
+    "origin": "project-orchestrator 0.4.9/scripts/review_run.py",
+    "rights_group": "local_editorial",
+    "status": "TARGETED_SYNTHETIC_CLI_CHECKS"
+  }
+}

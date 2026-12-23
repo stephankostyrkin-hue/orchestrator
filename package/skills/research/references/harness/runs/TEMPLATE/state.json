@@ -1,0 +1,11 @@
+{
+  "id": "TEMPLATE",
+  "task_ver": 1,
+  "mode": "полный",
+  "method_plan": {},
+  "stage": 1,
+  "approvals": [],
+  "branches": [],
+  "limits": {"search_actions": 40, "deep_checks": 10, "remaining_search_actions": 40, "remaining_deep_checks": 10},
+  "next_safe_step": "сформулировать постановку и дерево вопросов"
+}

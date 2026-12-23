@@ -1,0 +1,1298 @@
+{
+  "package": "project-orchestrator",
+  "version": "0.5.0",
+  "status": "PORTABLE_MODULAR_RELEASE",
+  "base_archive_sha256": "92dde1c6d99e4f86df4458def901acd27016439ef60db45c7dc4cfec023ffba5",
+  "default_profile": "core",
+  "profile_counts": {
+    "core": 1,
+    "full": 43,
+    "developer-tools": 1,
+    "all": 44
+  },
+  "main_skill_count": 1,
+  "dependency_skill_count": 43,
+  "total_skill_count": 44,
+  "stage_skill_count": 34,
+  "additional_cross_cutting_count": 8,
+  "developer_skill_count": 1,
+  "verification_scope": "File integrity and profile membership. See docs/VERIFICATION.md for limitations.",
+  "file_count_excluding_manifest": 255,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1717,
+      "sha256": "ef83e95a7251bc01a5744218f6abf5374aa574a925c5f306f894f515539cb2f5"
+    },
+    {
+      "path": "CONNECT-FULL.txt",
+      "bytes": 1807,
+      "sha256": "f2b386cec44220b547ac52fdd772f1e2c634b73ed3c61160e0de504cfeb1aaf2"
+    },
+    {
+      "path": "CONNECT-TOOLS.txt",
+      "bytes": 1171,
+      "sha256": "c5b3fba3f576d27767e5da71677864c35ba4ef44f8c5d215304a87f9d55d80d5"
+    },
+    {
+      "path": "CONNECT.en.txt",
+      "bytes": 835,
+      "sha256": "dd4f805488a3539ff26d263504dd867edddb5da551ff1de8cc6b6a985d8e8080"
+    },
+    {
+      "path": "CONNECT.txt",
+      "bytes": 174,
+      "sha256": "fc091b0c057ee80d6afdf5611468d5551c5d9e5125b93e2e4cd50a54235d9be6"
+    },
+    {
+      "path": "DEPENDENCIES.json",
+      "bytes": 30362,
+      "sha256": "29bb4b062529835529b12faf0e364feaa083c2a58e5547ecd645da3891300d9f"
+    },
+    {
+      "path": "DISTRIBUTION-TERMS.md",
+      "bytes": 4304,
+      "sha256": "66d0d5a2ece01d01d6d6746793b0dd88fd009dbc31217e84ff73e5a6f371e11c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5578,
+      "sha256": "ed7119f31a7f1c0dad9c0ab4ce7863a5e60395713c17b7fb6af98da9a0bda72a"
+    },
+    {
+      "path": "START-HERE.md",
+      "bytes": 3397,
+      "sha256": "103f1b7883d4921a58c3fefb89f1a422d6842ef09fe8feb9b08aa2925a95ec64"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "bytes": 7018,
+      "sha256": "5a9dc9c341bb53c312a3e37d05a5f36a7e5d7f0b6b337fbe00921cd499277d7b"
+    },
+    {
+      "path": "developer-tools/README.md",
+      "bytes": 2481,
+      "sha256": "79b7c6fa75d411ab93f0b1993d7b34d80bf97c1add3720e7a44e73f630d8549b"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/SKILL.md",
+      "bytes": 7121,
+      "sha256": "95504a0f20b0022a782b2178e52ab8887a5edbeb583734199edebe3a620758dc"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/references/project-scenarios.md",
+      "bytes": 12451,
+      "sha256": "237d8f708456d472a52b31a17ba8c75d118af16f4bea2d44351804e20b475da4"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/references/read-tools.md",
+      "bytes": 7096,
+      "sha256": "ccc68469e22191a739127aab4cc00ccf1421dcd36cb1e029879869f2a528b21a"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/references/review-run.md",
+      "bytes": 3560,
+      "sha256": "c11c873b1378f173fb87bd128485e2d5ab6fd8e2c36afc11fcef363e62912231"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/references/scenarios.json",
+      "bytes": 11887,
+      "sha256": "194f2fcf704fdc6d452d7cd3865e84f8e08d1e413d0cf361c68228f0a53f18ac"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/references/template-update.md",
+      "bytes": 11489,
+      "sha256": "661fb8e0e23ccbafafb28bd114cba2584d6f61a1d386ab319b00e1982fd6575b"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/scripts/check_scenarios.py",
+      "bytes": 16376,
+      "sha256": "d326de9a29611a0639ba5e3de86eb1d8d6d298e174c03864cda137322c6a2586"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/scripts/context_weight.py",
+      "bytes": 9299,
+      "sha256": "3db12cba002d05b061bada0bad27e1d780a4b499575cffaf615993e81e5f17db"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/scripts/project_check.py",
+      "bytes": 17210,
+      "sha256": "2f9a994db49ea545f2775ee860bd7e26c624ddbc9524eabad7d7b6a2c4f13fb3"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/scripts/review_run.py",
+      "bytes": 7245,
+      "sha256": "88fd8668fcf392734def42abb2547d91e68b18837c561fbcb3160a3fe4701c58"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/scripts/rule_duplicates.py",
+      "bytes": 9733,
+      "sha256": "72d0e6a8f350f33cc8bb04ed03011e7f0975ad9e0095e5103c044334ebfac4a1"
+    },
+    {
+      "path": "developer-tools/orchestrator-file-tools/scripts/template_update.py",
+      "bytes": 27995,
+      "sha256": "f2baa1981911549e64dabe660e2348fdd52bfce860518cc4f7548408612d2abd"
+    },
+    {
+      "path": "docs/METHODS.md",
+      "bytes": 10786,
+      "sha256": "8b220369e87dfde4216b8b136a1efe0653117fdfdef329548ad9dfcaa9c67c6b"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 4123,
+      "sha256": "b16307de580d2e44970993b3690cbccdaad24fab71422889a622cd3a57f11acc"
+    },
+    {
+      "path": "docs/developer-checks.json",
+      "bytes": 4123,
+      "sha256": "6e6ce5c6d2ad2f746a67fa34560f2b16ed809507f6f039a44edd3fc5fabe845c"
+    },
+    {
+      "path": "legal/LICENSE-SOURCES.md",
+      "bytes": 3488,
+      "sha256": "b0972e933d11434ed7b8b6157a032775d43792a860d548611a5896fb5a2f4192"
+    },
+    {
+      "path": "legal/LICENSE-anthropic-knowledge-work-plugins.txt",
+      "bytes": 11607,
+      "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26"
+    },
+    {
+      "path": "legal/LICENSE-baoyu-skills.txt",
+      "bytes": 1064,
+      "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7"
+    },
+    {
+      "path": "legal/LICENSE-cocoon-architecture-diagram.txt",
+      "bytes": 1066,
+      "sha256": "b9c8cd280ba143d733a73491e5bfa418f4b98a74d7700b81344a0981613126a1"
+    },
+    {
+      "path": "legal/LICENSE-everything-claude-code.txt",
+      "bytes": 1071,
+      "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+    },
+    {
+      "path": "legal/LICENSE-pm-skills-Apache-2.0.txt",
+      "bytes": 10712,
+      "sha256": "e5fe46f4634972731b752114e9992023e95e89e37c11713fdbee92dbc5141e85"
+    },
+    {
+      "path": "legal/LICENSE-wondelai-skills.txt",
+      "bytes": 1077,
+      "sha256": "87c3c90f9e673a76b8ca81049b8fe30996b910a7a80140c3ed57a2ee922d2579"
+    },
+    {
+      "path": "legal/MIT-nous-research.txt",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    },
+    {
+      "path": "legal/MIT-superpowers.txt",
+      "bytes": 1070,
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    {
+      "path": "legal/rights-inventory.json",
+      "bytes": 9444,
+      "sha256": "81c99fa68fab417e66ca65f9811cb8d07b7d22b823d1697cef24c63e5e58ee31"
+    },
+    {
+      "path": "skills/agent-fanout-research/SKILL.md",
+      "bytes": 40157,
+      "sha256": "554e77327c240cf54361d098f29fd7e1c6fb3bf3b29e7f033c44f5dadd42aa9b"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/ab-runs-hermes.md",
+      "bytes": 2269,
+      "sha256": "366963b6ea2d366091c1cc9e389f364499392aa87ee8cee706a031fadf840d6d"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/market-analysis-report.md",
+      "bytes": 3739,
+      "sha256": "cfddb43783c645ed2c45247a0c8e2473451cd52daa4358c0209338bddb252121"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/oss-landscape-scouting.md",
+      "bytes": 2533,
+      "sha256": "6b7e9a072404ab8093acdfcacbcfe055cc605dded1d1a49fc8931880a8cdbb82"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/owner-report-pipeline.md",
+      "bytes": 3759,
+      "sha256": "32aaa6a708e4fd812d7d85568cea27c136d35d42b7785496365f583919876854"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/quota-recovery.md",
+      "bytes": 2220,
+      "sha256": "1d90e599dbe42940bd286db668d00e740f0b3fa2a2cbcd5d465cac5601180be2"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/ru-market-data-sources.md",
+      "bytes": 1887,
+      "sha256": "771b37f4a2d1a1740079e6b4031b09bafb0df57ce542bf2ae10411ae78349725"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/session-forensics.md",
+      "bytes": 5604,
+      "sha256": "d8c5cea45e16f6364d2ac04dcc1431e317f74a9e16e2ca479834ca656ecca7aa"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/skill-adoption.md",
+      "bytes": 3298,
+      "sha256": "eeb8c89d88ac69b9dd5b8a2da92f221fb2fe9b632760848e7a556734bedbbe60"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/tool-duels.md",
+      "bytes": 1618,
+      "sha256": "3e206cf70f67e0de1dc00b073149586c308536706b9c53da212626b44c1b0897"
+    },
+    {
+      "path": "skills/agent-fanout-research/references/workflow-audits.md",
+      "bytes": 12340,
+      "sha256": "27b91f32a43531eec4d953a8806393e675fa46c754c47de94f0b32707019f7e2"
+    },
+    {
+      "path": "skills/architecture-diagram/PROVENANCE.md",
+      "bytes": 1248,
+      "sha256": "8376fed8faa195dbb2eb84c867e7567fd3d142c677ab324d22b720f4211b249e"
+    },
+    {
+      "path": "skills/architecture-diagram/SKILL.md",
+      "bytes": 6565,
+      "sha256": "9de22869b87d8e2579cbd00e995b26146e2a81be593efacfda9458f9e5ea7b6e"
+    },
+    {
+      "path": "skills/architecture-diagram/templates/template.html",
+      "bytes": 12483,
+      "sha256": "d17a1631a14f108dd469ad16c83d667d917565ebe780f42fad7321be327de442"
+    },
+    {
+      "path": "skills/baoyu-infographic/PORT_NOTES.md",
+      "bytes": 1594,
+      "sha256": "cd6e8437dcb1bb93513884b79b4a6efc24df9a7d8dad7f25abdc9e3eeb9bbea2"
+    },
+    {
+      "path": "skills/baoyu-infographic/PROVENANCE.md",
+      "bytes": 2980,
+      "sha256": "47c46306a458bcf9266f3f6e837ce8765aeb33a39c753673a0b041868bddbe0e"
+    },
+    {
+      "path": "skills/baoyu-infographic/SKILL.md",
+      "bytes": 11880,
+      "sha256": "e40ca2e47f0f0e5df9d8da86403ac17e2008fc365178eab5ee8fac71b1649aee"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/analysis-framework.md",
+      "bytes": 7490,
+      "sha256": "666d5682334ffde15bbd095a19d0720aa877b0f8c411cafbb60889f3f16fe71a"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/base-prompt.md",
+      "bytes": 1082,
+      "sha256": "a0d476aa0042d25d4c757e7f400883a04f586e74920ac822b89a50dffa185d16"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/bento-grid.md",
+      "bytes": 851,
+      "sha256": "b8dfb690b90d935483c5bfcfbd1476f31b392990fe81b1b67ad571008f6e6e99"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/binary-comparison.md",
+      "bytes": 1278,
+      "sha256": "6740c77e89b4cd120e2da9c96feb447fb707e40ef42ee1774794337c8079c8ee"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/bridge.md",
+      "bytes": 907,
+      "sha256": "ead9bd74c76c6de214e0fcee0b6bb756764b10f67ccaba52b591d05136bc7e1d"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/circular-flow.md",
+      "bytes": 759,
+      "sha256": "96c560cdf274e62cebecdd864e7d7a18ce44863c78cbda3ff62f48233839e859"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/comic-strip.md",
+      "bytes": 847,
+      "sha256": "3ed52755443e435304cb28925da1f7465bd6186aac2ac125d9336c8e0afed028"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/comparison-matrix.md",
+      "bytes": 893,
+      "sha256": "77bfeb08fd66287e11db575582262f80a6c8471c5dfa6b9508e3c48e567ae14e"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/dashboard.md",
+      "bytes": 776,
+      "sha256": "045514ab6f196ff0ab2c7ead9755e955eff582c5cdedc163eb0a4b18aebee2b6"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/dense-modules.md",
+      "bytes": 3673,
+      "sha256": "5d73084f494c863b5c6186925f0eec0372a80157b63ebc6021379a5659b10420"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/funnel.md",
+      "bytes": 821,
+      "sha256": "e505f04f334d8da00607972b19b23f9a2e24b6c2cff8cdb8fbe6baa0698c7286"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/hierarchical-layers.md",
+      "bytes": 1180,
+      "sha256": "5fdacc7c543788a32d9e73b4cc26465e54adec498dd4975cdcff85ca2f2d1da9"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/hub-spoke.md",
+      "bytes": 865,
+      "sha256": "d79526313a7f6550e5586652d871dee3b958c2ea400242a9a9c3f2bccf4b57a5"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/iceberg.md",
+      "bytes": 884,
+      "sha256": "26a21caf9a3d8dd4172565953f2cd060bca0b3ab2afd82f54828dc7542f5e9e3"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/isometric-map.md",
+      "bytes": 833,
+      "sha256": "ec0be8d54e5a8db5182696c637fd8769f9b9a6c7f4f190ca9f6f4ea7fc00732a"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/jigsaw.md",
+      "bytes": 844,
+      "sha256": "1b5566cdf0981677bf79437a6c5877749a7ecc22fcf1cccc1bee864c9d865e75"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/linear-progression.md",
+      "bytes": 1238,
+      "sha256": "65dea6f3fc3c131c7d3fc32050e541b3f60e5896699adc0e8624d1c5cc469757"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/periodic-table.md",
+      "bytes": 774,
+      "sha256": "8fa5c1823092eecd84e88cf8a3f9547e5ce7389dfeec4fd87b6277154f33f858"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/story-mountain.md",
+      "bytes": 815,
+      "sha256": "251491e38320301caa0e2c29c4d7c73f910f598c8a00f924eb7e58a70cc7f2e8"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/structural-breakdown.md",
+      "bytes": 1118,
+      "sha256": "eff60da27c0603113a283488824312e1078140872ff204935bf2c3cfe712c1fc"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/tree-branching.md",
+      "bytes": 913,
+      "sha256": "f493c76aa8d5ace6b5cf96a8ca2480f1131ee2ad41d335fdcb82f3ab83d928fc"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/venn-diagram.md",
+      "bytes": 825,
+      "sha256": "c0babb164e540dcdc83f9006835024d04e3e2782665ceac4742e59b02a0cfd48"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/layouts/winding-roadmap.md",
+      "bytes": 799,
+      "sha256": "52dc70d953e795696a71a4331b951cc428283016d8a01e0ffcf9f1d79eb6e4f4"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/structured-content-template.md",
+      "bytes": 5515,
+      "sha256": "d979b8d4fb37746fbf404d5737ec76e5837f066b97f6bd45c9b9b9478bee0877"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/aged-academia.md",
+      "bytes": 990,
+      "sha256": "596be4263818615dc491531bb326370a276c3995d13b27a7d3222da7ab8fffd3"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/bold-graphic.md",
+      "bytes": 920,
+      "sha256": "d7262e681a5d8ca93aea397dbd4f00925724af9d20909adef877f5f117e2dabd"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/chalkboard.md",
+      "bytes": 2204,
+      "sha256": "d903ffb1bd67b7f05972acbf82fec2305d93c149f458ad434097e4b18ff94df5"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/claymation.md",
+      "bytes": 654,
+      "sha256": "c55e726c0d1156f2715107dd3b3d3c60af385b48db33b6121cb569494aa59644"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/corporate-memphis.md",
+      "bytes": 612,
+      "sha256": "156e6e27009fdc3305e97ef242cb1a45fac65a054f73cd62718ce99bf5171ebf"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/craft-handmade.md",
+      "bytes": 1429,
+      "sha256": "91740549239ab391d18532c83317a137c68cb11ab33ea154130db68a791288c0"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/cyberpunk-neon.md",
+      "bytes": 625,
+      "sha256": "68fdaa033dbece53c5e788972ab47fc548df621f23c1ab408c7c633b457f6491"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/hand-drawn-edu.md",
+      "bytes": 2648,
+      "sha256": "f08c3abbdde1b63a8ff8e5a6d82024d2bf961fcff42c032510cf8dd0194e48b8"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/ikea-manual.md",
+      "bytes": 572,
+      "sha256": "64816d33fd9fb5c22024d2db48f9e4ca7ca38c64cfad1d020880c7f32ccd5690"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/kawaii.md",
+      "bytes": 653,
+      "sha256": "d88bf32f4257c13ee68b6b13e7af733aa67b4eedce14e50182a791272f389f3a"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/knolling.md",
+      "bytes": 584,
+      "sha256": "59302d093c12766b1924e659c406429cc2543055ddf791f0d42760a1b2eaafbd"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/lego-brick.md",
+      "bytes": 574,
+      "sha256": "3753f54d30e02bce4de89a1ace9db4ba82bd8395ae8f643c3670449aaaab04c7"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/morandi-journal.md",
+      "bytes": 2233,
+      "sha256": "13d230f40671f05d80c6e8b134e426da1c7f5a463d354ab241ca0f1ee30fec0d"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/origami.md",
+      "bytes": 607,
+      "sha256": "58f51438267c1499591d272bd7e434283565799889a4b0c75debf2329f2b919b"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/pixel-art.md",
+      "bytes": 562,
+      "sha256": "1a1dffbccf818e77fd8b16f7a5872e245a934db77ce2aa2a5b6348268bb2f5f3"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/pop-laboratory.md",
+      "bytes": 2174,
+      "sha256": "c920d07989697c46aa3482fe2b2f4c6387ab803e3f19ca11206a35a2ac7b7ff9"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/retro-pop-grid.md",
+      "bytes": 2106,
+      "sha256": "d59faa1639c15a6624c51746d9725de50a40c448dbbeba8faf6eb00ac3468023"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/storybook-watercolor.md",
+      "bytes": 703,
+      "sha256": "d7067bc69f56f3fad42e3f2671c86317c36962f38fd69a181f9d606d6fd54f88"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/subway-map.md",
+      "bytes": 591,
+      "sha256": "a122e7f9f5b990f804b717d6e696f916922ff61227e72bfe5e540fd51c66d359"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/technical-schematic.md",
+      "bytes": 983,
+      "sha256": "2b21ce445c6a2b1ef280c2d7b4cb8e87e2f6e720f85cb68a8ba40a5c2d73a12d"
+    },
+    {
+      "path": "skills/baoyu-infographic/references/styles/ui-wireframe.md",
+      "bytes": 596,
+      "sha256": "9a27502ab6bba76ad042cfa08834053f9e563c76cc8ffb46456cd3db2a6523a3"
+    },
+    {
+      "path": "skills/claude-design/SKILL.md",
+      "bytes": 51636,
+      "sha256": "ad68a006b8c0d0a4b235f080af9b194c967237dc261be13c42988f3dc5901427"
+    },
+    {
+      "path": "skills/claude-design/references/visual-review-workflow.md",
+      "bytes": 10038,
+      "sha256": "89db7b71fede34556b56bc7c30ca7224656772a11e8a22a8f21ffd5d591019ae"
+    },
+    {
+      "path": "skills/content-delivery/SKILL.md",
+      "bytes": 5598,
+      "sha256": "a07bf45eb8cf954736ff3246a27e070bce4a2419d39eda52af3a419b14b10784"
+    },
+    {
+      "path": "skills/data-charts/PROVENANCE.md",
+      "bytes": 1197,
+      "sha256": "d4e80d2afdacebb0502229a49a1a851c734d00ac237781c56f30717fff059fbf"
+    },
+    {
+      "path": "skills/data-charts/SKILL.md",
+      "bytes": 2945,
+      "sha256": "bac981f8505326f52928545e528313547701c6c25299069b69524457d0dd4c90"
+    },
+    {
+      "path": "skills/define-hypothesis/PROVENANCE.json",
+      "bytes": 1843,
+      "sha256": "b34db0b16e965eec4a7056eb1b23d9ad13455dd791e6c7dc6c581429f6446de0"
+    },
+    {
+      "path": "skills/define-hypothesis/SKILL.md",
+      "bytes": 3922,
+      "sha256": "79cb333b34a7f63ee2ad284bb31d9c8887c6399352ae2e838d3c07efb8861c99"
+    },
+    {
+      "path": "skills/define-hypothesis/references/EXAMPLE.md",
+      "bytes": 5451,
+      "sha256": "35107b788c8ba8d83bf089a503ada318210a208724f37c8e03eb6982a594de9c"
+    },
+    {
+      "path": "skills/define-hypothesis/references/TEMPLATE.md",
+      "bytes": 2837,
+      "sha256": "312cfa2a03067f3e5c64930189041bd15273a95ed1216037e2bb4d5a0a68da8c"
+    },
+    {
+      "path": "skills/define-problem-statement/PROVENANCE.json",
+      "bytes": 1871,
+      "sha256": "e465aa56e3010a513ec36ea85035eb8177b4c5cca62a494be76b2a1693bad667"
+    },
+    {
+      "path": "skills/define-problem-statement/SKILL.md",
+      "bytes": 3785,
+      "sha256": "34c15cdcbe6fee833bff9dfe74bb9c4fb7e1e195fbeccb6864fb36487f66cfc1"
+    },
+    {
+      "path": "skills/define-problem-statement/references/EXAMPLE.md",
+      "bytes": 3675,
+      "sha256": "2a7240305a44a78646e30a61691feb39e01efc12bdfd14984397c4b008292ba4"
+    },
+    {
+      "path": "skills/define-problem-statement/references/TEMPLATE.md",
+      "bytes": 1727,
+      "sha256": "8fc4cd3376be6ef2199bab27b861f3fea99038ba3afe77b6dd8c6b109065422b"
+    },
+    {
+      "path": "skills/deliver-acceptance-criteria/PROVENANCE.json",
+      "bytes": 1883,
+      "sha256": "eedde95f1a2b5e8e24fa7dc5ef837ce615b6abe8a46b6eef9f98c327cc705b54"
+    },
+    {
+      "path": "skills/deliver-acceptance-criteria/SKILL.md",
+      "bytes": 4121,
+      "sha256": "3177b46f9b67cef77dd679dcb0fd07b64c95f24b6aa7f1915036313c996e8b6a"
+    },
+    {
+      "path": "skills/deliver-acceptance-criteria/references/EXAMPLE.md",
+      "bytes": 2855,
+      "sha256": "90532a6db44da6a9459a21c0b9b12d46f27218f61a606c2ca22f6f18cb6b258e"
+    },
+    {
+      "path": "skills/deliver-acceptance-criteria/references/TEMPLATE.md",
+      "bytes": 1668,
+      "sha256": "feba9eee3e40e70240e1129f0ff9dd45de8f8305fb41df0e4b1e013610db8c27"
+    },
+    {
+      "path": "skills/deliver-edge-cases/PROVENANCE.json",
+      "bytes": 1847,
+      "sha256": "f770445ae5f631b70eceda2e45aace42bd45d4fff81b6cb889b6bd7c547f8a03"
+    },
+    {
+      "path": "skills/deliver-edge-cases/SKILL.md",
+      "bytes": 4405,
+      "sha256": "2561bff95e400bb981a7719bdf263b84527d41e7c7f9d854140cdc39fc3924e7"
+    },
+    {
+      "path": "skills/deliver-edge-cases/references/EXAMPLE.md",
+      "bytes": 7344,
+      "sha256": "8c2c2f36ec748ce07d4f9fecfc8e8baa27e1b0d3f1d6741e45fdd5b2eedc46ae"
+    },
+    {
+      "path": "skills/deliver-edge-cases/references/TEMPLATE.md",
+      "bytes": 3541,
+      "sha256": "82b8381d6a7312bf4b8be74b6922dfdb75755729e32bfca62acbf6dace107910"
+    },
+    {
+      "path": "skills/deliver-launch-checklist/PROVENANCE.json",
+      "bytes": 1894,
+      "sha256": "b5fcd556fae88d2ec88f735f14a7fc429711c282f065fcdf74323adb015d9571"
+    },
+    {
+      "path": "skills/deliver-launch-checklist/SKILL.md",
+      "bytes": 3938,
+      "sha256": "d08b1c791d11becfa2b2050a9c923a97276cf4ff980c3b1a6d692a3e4c88e6c7"
+    },
+    {
+      "path": "skills/deliver-launch-checklist/references/EXAMPLE.md",
+      "bytes": 9478,
+      "sha256": "3c83dd79f056c3594041b4df7e9d0c967b5977aaa8b9907fc7577408ec6707b7"
+    },
+    {
+      "path": "skills/deliver-launch-checklist/references/TEMPLATE.md",
+      "bytes": 5228,
+      "sha256": "514ca5baad61b3acf2f182a229fa3fc6b34f19d136a9b509c5ad9884411f62b4"
+    },
+    {
+      "path": "skills/deliver-prd/PROVENANCE.json",
+      "bytes": 1819,
+      "sha256": "9cee0c2402075e0ad84b622fd21c0ebf6766b782b57ca5f03734b7ea34156ac0"
+    },
+    {
+      "path": "skills/deliver-prd/SKILL.md",
+      "bytes": 8694,
+      "sha256": "50ed536fe5105c56655889defc458c1be6e154d5a1e7aff36e62cee89afe79d4"
+    },
+    {
+      "path": "skills/deliver-prd/references/EXAMPLE.md",
+      "bytes": 13717,
+      "sha256": "222e0dc71f39d4f9a98b6dd9df8378a1b06d16c0c2237eac8f3156ecd89ad083"
+    },
+    {
+      "path": "skills/deliver-prd/references/TEMPLATE.md",
+      "bytes": 9828,
+      "sha256": "a3873cc28770e403a66e1297c0b8cc1e56c66f45f2c5cbbc628f900825f5ec0a"
+    },
+    {
+      "path": "skills/deliver-release-notes/PROVENANCE.json",
+      "bytes": 1882,
+      "sha256": "87330f4bc3044ef092abd8731107d1d6007400bb0791dc33416efee17b0021e5"
+    },
+    {
+      "path": "skills/deliver-release-notes/SKILL.md",
+      "bytes": 3902,
+      "sha256": "f56801a8fa7ffc21eff534ae5f5a5a5ef95ea4739ea805493b4ceef995f771ba"
+    },
+    {
+      "path": "skills/deliver-release-notes/references/EXAMPLE.md",
+      "bytes": 5424,
+      "sha256": "dda9e1fadfb423ce937930db3cbd63ba1f68eb4e39afc02edfda8f360a291884"
+    },
+    {
+      "path": "skills/deliver-release-notes/references/TEMPLATE.md",
+      "bytes": 1672,
+      "sha256": "32f1e2d36abd5652d37464a75fc076d2cb66f7e6752c2fdb5dce942130a52de5"
+    },
+    {
+      "path": "skills/develop-adr/PROVENANCE.json",
+      "bytes": 1819,
+      "sha256": "a133726c4646b0df5b24ad00cfef5480128cca27dd5e2f757d8efac82a2dfb8e"
+    },
+    {
+      "path": "skills/develop-adr/SKILL.md",
+      "bytes": 4856,
+      "sha256": "6aa0ee764a13d264f88ebaa0de30c48058b46feefb26ea81707f779e7acf1ae0"
+    },
+    {
+      "path": "skills/develop-adr/references/EXAMPLE.md",
+      "bytes": 4840,
+      "sha256": "a2786a3037aaa059d236bcecb0b81a3c95a651011beb094e64d0788233fe9b71"
+    },
+    {
+      "path": "skills/develop-adr/references/TEMPLATE.md",
+      "bytes": 2771,
+      "sha256": "08a4cbb5ba3814d4c5b05d7823a9e27a3753ea2021a3bd7c86d59b7caf815113"
+    },
+    {
+      "path": "skills/develop-solution-brief/PROVENANCE.json",
+      "bytes": 1863,
+      "sha256": "9f97c6f948b32a23f74ddb32c6a8d92d5b56b2f864b44fe4e6268285a0c203d9"
+    },
+    {
+      "path": "skills/develop-solution-brief/SKILL.md",
+      "bytes": 3901,
+      "sha256": "47d678938c78ba1b0506fe5f7e4541b3f6b89c8c4e3e62f8252d9e30730ed2b1"
+    },
+    {
+      "path": "skills/develop-solution-brief/references/EXAMPLE.md",
+      "bytes": 3216,
+      "sha256": "a4451fde017b9ab9b9b7f3472e77d76764692fcce2b626608b5753e792b90507"
+    },
+    {
+      "path": "skills/develop-solution-brief/references/TEMPLATE.md",
+      "bytes": 1896,
+      "sha256": "b148f4fb0bc52d9cf7d676fa73b1d0c38bd42b20cc996d7c6b43bd1782288f77"
+    },
+    {
+      "path": "skills/discover-competitive-analysis/PROVENANCE.json",
+      "bytes": 1891,
+      "sha256": "700d3488780ee1437c7ffb0f36301b4cad24b53e5d23e1ab1dde8cf988fdd1d3"
+    },
+    {
+      "path": "skills/discover-competitive-analysis/SKILL.md",
+      "bytes": 4609,
+      "sha256": "6451bbe04875b0b9a891da2d865bd1e936723bd32e5b73621ac1e8bcf4081f3d"
+    },
+    {
+      "path": "skills/discover-competitive-analysis/references/EXAMPLE.md",
+      "bytes": 9227,
+      "sha256": "520421c601e03bbae7eea30f01020e9253a9ac0e937ebc2cd25995467e5407b6"
+    },
+    {
+      "path": "skills/discover-competitive-analysis/references/TEMPLATE.md",
+      "bytes": 5401,
+      "sha256": "17b711ca1669daafe433647cbff3133c02890cb27391ee2c7f3ef72f5adaa4d6"
+    },
+    {
+      "path": "skills/discover-interview-synthesis/PROVENANCE.json",
+      "bytes": 1910,
+      "sha256": "68bf4a28baa413678939b552643452578a686ba74c5c5479f6627177d7fa0784"
+    },
+    {
+      "path": "skills/discover-interview-synthesis/SKILL.md",
+      "bytes": 6129,
+      "sha256": "c9daeb829a0537f12db77a5a42c7cd9135864e749ebfed6d2c45cdfaca8f6cf7"
+    },
+    {
+      "path": "skills/discover-interview-synthesis/references/EXAMPLE.md",
+      "bytes": 11098,
+      "sha256": "a997d8d08ec1ff2eace6ca0293ad8a5abd1038930c7141c87cb8fa4d5a5d9367"
+    },
+    {
+      "path": "skills/discover-interview-synthesis/references/TEMPLATE.md",
+      "bytes": 3544,
+      "sha256": "5d0607a54efc03eca894eb9261bfe8ae426b29375a977f7f740876d455ebc623"
+    },
+    {
+      "path": "skills/documentation/PORTABILITY.md",
+      "bytes": 3476,
+      "sha256": "be4f09ffcde6a670d42e9774aae0b1a8eebab5ad91fd9805eaedcd036b9f5a25"
+    },
+    {
+      "path": "skills/documentation/SKILL.md",
+      "bytes": 2533,
+      "sha256": "961d84fbca06e82e57d76348eeb468f89e4b5f3df219dac430f23114cadff075"
+    },
+    {
+      "path": "skills/dogfood/PORTABILITY.md",
+      "bytes": 3267,
+      "sha256": "5fb8dfdc7bae00c87b6ccf4e7822f21dd18eabe4b056a035b822c35a65a66333"
+    },
+    {
+      "path": "skills/dogfood/SKILL.md",
+      "bytes": 7811,
+      "sha256": "ebaf10bd646b36eab0cc026fcb2e4ac462e128958fe57f980875b8de4ceb144e"
+    },
+    {
+      "path": "skills/dogfood/references/issue-taxonomy.md",
+      "bytes": 3682,
+      "sha256": "b90546fab5b59494ebea35b957ccc1d98bab8eaeaaa3529a142b15ea96df2b31"
+    },
+    {
+      "path": "skills/dogfood/templates/dogfood-report-template.md",
+      "bytes": 1565,
+      "sha256": "0ad66aba5309d8a9dbd4af0a7cdbbdf9e9f807e2d682f7b12ce43b6a105c4fd5"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/PROVENANCE.json",
+      "bytes": 1911,
+      "sha256": "2abf4f9510030da86c1b568c405e629cf3592983678dffe1d1244316c41078c1"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/SKILL.md",
+      "bytes": 24409,
+      "sha256": "4588d59b8a06f9a2b34d783acfc3967135a4698e95c9281af52e900cad583155"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/references/EXAMPLE.md",
+      "bytes": 14450,
+      "sha256": "d54827a0c97e93037b0fc5a20b746c0ee6e2d0d7c9538c1e470fb50787197027"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/references/TEMPLATE.md",
+      "bytes": 5957,
+      "sha256": "0795b358954767693872ae10030bfe8be920c4d688687cef87730013497fe965"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/references/frameworks.md",
+      "bytes": 3605,
+      "sha256": "4ff676cfcd52786fe41548706e2c91c726ccfc20206696e37b88901aa3d13f87"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/references/recommendable-tiers.md",
+      "bytes": 3598,
+      "sha256": "3d862e38a0915a4995d8f062d98ef2cba70b5b7934c096d781224ee96130415a"
+    },
+    {
+      "path": "skills/foundation-prioritized-action-plan/references/skill-catalog.md",
+      "bytes": 9138,
+      "sha256": "5096706c5d8e4fdf1cf2db4ae0272ed7d04a151320221922431698170a8e2604"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/PROVENANCE.json",
+      "bytes": 1806,
+      "sha256": "28720024ba685d5930b928f414d0a0f26140fab1085ca14484e28ea56978d6b2"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/SKILL.md",
+      "bytes": 19513,
+      "sha256": "58d202a26bd344b490261d74b704219c43208d1f4738700d9e52f51c47856e37"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/references/bad-strategy.md",
+      "bytes": 11977,
+      "sha256": "28897e0d1973d483362feec44f228299b6ce18521c63b056e7f194495d1200a6"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/references/case-studies.md",
+      "bytes": 12967,
+      "sha256": "5e3315ea362aec07ff9af6eff593d7223c13e49bb37806633198da50a358ada6"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/references/dynamics-inertia.md",
+      "bytes": 11773,
+      "sha256": "87679e5f393b04b64a2b415b77fbc0f18bdc1ef8bd7a5c4045bce886da73984e"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/references/kernel.md",
+      "bytes": 12051,
+      "sha256": "491141f94e43657b87fce8c1a8579243245daedb9a5432ca47720f0eb2c76a81"
+    },
+    {
+      "path": "skills/good-strategy-bad-strategy/references/sources-of-power.md",
+      "bytes": 11845,
+      "sha256": "80fb2c0ff37d95aea62b9471315528ba9eef67316fecc2c333165e5e2f3e2401"
+    },
+    {
+      "path": "skills/grounded-citations/SKILL.md",
+      "bytes": 19407,
+      "sha256": "e59e3f58694b01ddf19e76fc96d876154517b8dc3ac72226beb85e9c6bb3092c"
+    },
+    {
+      "path": "skills/grounded-citations/references/citation-formats.md",
+      "bytes": 2591,
+      "sha256": "2c0e12ce0687a7bec9689791c713c170fd0234defe0aa2165910032ed9f25007"
+    },
+    {
+      "path": "skills/grounded-citations/references/grounding-rationale.md",
+      "bytes": 3127,
+      "sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1"
+    },
+    {
+      "path": "skills/grounded-citations/scripts/_hermes_home.py",
+      "bytes": 836,
+      "sha256": "4bfa31ce48ffaca3ae3fdd2ba5f093a2bedc34b057eec22a38f46e2d68b333d4"
+    },
+    {
+      "path": "skills/grounded-citations/scripts/sources.py",
+      "bytes": 25808,
+      "sha256": "a867ae6ba99166b4114bfef1c15b57036e286fe22c48534caec28cc8335bde0c"
+    },
+    {
+      "path": "skills/growth-log-pattern/PORTABILITY.md",
+      "bytes": 3308,
+      "sha256": "13830daed619bf2bfd6db868d818a705d66391e8c31fbe6e9d439a35ec2dedc6"
+    },
+    {
+      "path": "skills/growth-log-pattern/SKILL.md",
+      "bytes": 3143,
+      "sha256": "981581a91080953954d1b9e9e0c8ff19be2bb8c80a70f6e72ec022b135744172"
+    },
+    {
+      "path": "skills/lesson-card/SKILL.md",
+      "bytes": 1236,
+      "sha256": "6059f38daf01c7e85685f605dccc42d3ba4bb06cebc09d156c3ba28eca046208"
+    },
+    {
+      "path": "skills/lesson-marker/SKILL.md",
+      "bytes": 1565,
+      "sha256": "43eb4f776bd87ae4c08c7b45c2769edf1677d59001edcfe2358bae3dc890156a"
+    },
+    {
+      "path": "skills/measure-instrumentation-spec/PROVENANCE.json",
+      "bytes": 1910,
+      "sha256": "22573ebc35776b8d6ef13253f7b364836a4eec2f127c0fed04ee66cc52ad7302"
+    },
+    {
+      "path": "skills/measure-instrumentation-spec/SKILL.md",
+      "bytes": 6141,
+      "sha256": "339bb252e6524626ae679e06976f97ed4f963aa6c29196328af1dacb42d757b1"
+    },
+    {
+      "path": "skills/measure-instrumentation-spec/references/EXAMPLE.md",
+      "bytes": 11229,
+      "sha256": "3fd4be8443de46c19f1d62b3f28d29dfa2a6bbc11dd77f7e20d4ecc421b5d95b"
+    },
+    {
+      "path": "skills/measure-instrumentation-spec/references/TEMPLATE.md",
+      "bytes": 10849,
+      "sha256": "f1fb43d7f9e145218ebf3609c05b43024a23bbbd65ed7ad33fd4a07e293674ae"
+    },
+    {
+      "path": "skills/orchestrator-editorial/SKILL.md",
+      "bytes": 2834,
+      "sha256": "9065666304f2159c302f54082f2b159b1da213128f66910acd0d61b927a49428"
+    },
+    {
+      "path": "skills/orchestrator-marketing/SKILL.md",
+      "bytes": 3675,
+      "sha256": "1e5b75835fa57910ebcf71e59a81d5b80b90a3037ea0dc046d80731dcbb930c3"
+    },
+    {
+      "path": "skills/production-audit/PORTABILITY.md",
+      "bytes": 3490,
+      "sha256": "ed45929f1b6e36214d6e9cc1b0f173abfadea7f78eb7150efddb233a54e65727"
+    },
+    {
+      "path": "skills/production-audit/SKILL.md",
+      "bytes": 8493,
+      "sha256": "21767c254bbc817c0404ef14fee1fd541a097a9601edde1b26afd9f79c3e1a06"
+    },
+    {
+      "path": "skills/project-handoff/SKILL.md",
+      "bytes": 32854,
+      "sha256": "77adb0f9b04203731ba2df539b05f44648f6b01fbf31391f81850769dd25a9e3"
+    },
+    {
+      "path": "skills/project-handoff/references/local-core-panel-patterns.md",
+      "bytes": 3252,
+      "sha256": "63f9d47af81ca8d88d1d1290e53ba80065fe0308fbf546756e8ee8db772d1b0e"
+    },
+    {
+      "path": "skills/project-handoff/references/project-role-map.md",
+      "bytes": 1631,
+      "sha256": "a1063eef81162dcfd951e548e8efed969fbd1bac95659f65dbb35f789c148b11"
+    },
+    {
+      "path": "skills/project-handoff/templates/implementation-mandate-prompt.md",
+      "bytes": 1753,
+      "sha256": "20e90856ceef0f630cf9a47c194ae5ed826b362fb438d1ed8edf5594b576dcfb"
+    },
+    {
+      "path": "skills/project-orchestrator/SKILL.md",
+      "bytes": 4876,
+      "sha256": "15897dbcb299a0c488998b4605df9d671344457c2a4688a21519da3be08f74fe"
+    },
+    {
+      "path": "skills/project-orchestrator/references/delegation.md",
+      "bytes": 2532,
+      "sha256": "855c7964a7e317dee299c9276db2a9352f32d348ddb04ca294b52e5fbff1ff70"
+    },
+    {
+      "path": "skills/project-orchestrator/references/deployment.md",
+      "bytes": 6222,
+      "sha256": "7aa2ebdea07a1884b2e59cb9358134eccdd4d0e2fb33d38453e9221482c534ee"
+    },
+    {
+      "path": "skills/project-orchestrator/references/external-methods.md",
+      "bytes": 2952,
+      "sha256": "cab6cc704b5b963d8d8d941ec116e23bb4afb9c818050d8162ddfee66714022e"
+    },
+    {
+      "path": "skills/project-orchestrator/references/first-task.md",
+      "bytes": 6104,
+      "sha256": "0c0d544acee5b8e10d395aa661b8f97663fa65741c9ad78fa9950f59bc8c076a"
+    },
+    {
+      "path": "skills/project-orchestrator/references/pipeline.json",
+      "bytes": 50937,
+      "sha256": "5e2f027b836750853593048defd95ec5338ba1882a1d66f10d5e722bae749e5e"
+    },
+    {
+      "path": "skills/project-orchestrator/references/skills-catalog.md",
+      "bytes": 2711,
+      "sha256": "59e37596d560588ee9f576b0f0608e5a9de9a505ab34b7bfd289e77ab4b60fe2"
+    },
+    {
+      "path": "skills/project-orchestrator/references/starting-preferences.md",
+      "bytes": 1089,
+      "sha256": "b1e71f0064eab13af5e0b9f29a4149a4aa4bb3731cab2904c9efe63a7c796f2f"
+    },
+    {
+      "path": "skills/project-orchestrator/references/vibe-coding.md",
+      "bytes": 3467,
+      "sha256": "f63bcdde9f6674b983334d57e25550159f683d50a0499674b35a5498933496f7"
+    },
+    {
+      "path": "skills/project-orchestrator/references/workflow.md",
+      "bytes": 3089,
+      "sha256": "30ac3a79e9255bdef5b3a0abae0508fd65fe9d7f79b5715fb47423b244f25783"
+    },
+    {
+      "path": "skills/project-orchestrator/templates/project/AGENTS.md",
+      "bytes": 1699,
+      "sha256": "3914f2d7bd4ab8fb8c784024e6d02d425694699237c37f08543571aac220f3c8"
+    },
+    {
+      "path": "skills/project-orchestrator/templates/project/business/decisions.md",
+      "bytes": 924,
+      "sha256": "d45bdd070a07ace56cb6d6cdd94126066f982bd6acc844c7408b9bcc6d0753d3"
+    },
+    {
+      "path": "skills/project-orchestrator/templates/project/plans/current.md",
+      "bytes": 1019,
+      "sha256": "454a03cdc8903e23a33b8953dcf81d6a812c3b5a19bdf4a127d1b14802c499ea"
+    },
+    {
+      "path": "skills/requesting-code-review/LICENSE.upstream",
+      "bytes": 1070,
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    {
+      "path": "skills/requesting-code-review/PORTABILITY.md",
+      "bytes": 2329,
+      "sha256": "f7401b8384103b38db793a0a9eddaf9bea57dc14a903d0387fef0910582d7b80"
+    },
+    {
+      "path": "skills/requesting-code-review/SKILL.md",
+      "bytes": 15838,
+      "sha256": "c380cb7da408eb468a3fccaef39f832c0db53925e980a73a406b715c753df8cc"
+    },
+    {
+      "path": "skills/requirements-intake/SKILL.md",
+      "bytes": 18266,
+      "sha256": "c321a6dbcdf4680b234537ce1bf8c5d46cc9d2359750ce85c791fd13e1a28d43"
+    },
+    {
+      "path": "skills/research-digest/SKILL.md",
+      "bytes": 17282,
+      "sha256": "ce6d57036b9b26e956f5fa67090c91a0f7f7f2e57c79387248b07c414ad2d975"
+    },
+    {
+      "path": "skills/research/SKILL.md",
+      "bytes": 14452,
+      "sha256": "df68d3ba880b9d2d09a82cdf9e4effbde07230f5741fee2c132eb91b510e986e"
+    },
+    {
+      "path": "skills/research/references/harness/checks/README.md",
+      "bytes": 2836,
+      "sha256": "68b0db4226b8b62df7252a205846b1d53b963b6839821dc803a015dcd3fd7eec"
+    },
+    {
+      "path": "skills/research/references/harness/checks/router-protocol.md",
+      "bytes": 6243,
+      "sha256": "a67d0b59b9c554f685fe9adf4e7da57d14679f7712f9277bdb21a5672b18aa61"
+    },
+    {
+      "path": "skills/research/references/harness/checks/validate_records.py",
+      "bytes": 6548,
+      "sha256": "42ee39a1f5d3e46984ae776cbdd1d343ae79de49e83ca345513b85134284fd38"
+    },
+    {
+      "path": "skills/research/references/harness/contracts/branch.md",
+      "bytes": 3120,
+      "sha256": "06a2f1812e05f14b6484320737adef0ab5c2bc55c0b2276534af0290b5b2f55a"
+    },
+    {
+      "path": "skills/research/references/harness/contracts/entities.md",
+      "bytes": 7252,
+      "sha256": "a7885376e84ecbf38519607605c92bebfe1b76762c1f78fd34a5216054b21024"
+    },
+    {
+      "path": "skills/research/references/harness/contracts/formats.md",
+      "bytes": 3872,
+      "sha256": "56ff58572a5c3bc119cfb55dad7c9775ff9981a8941319c31fe85d7cfa1570d0"
+    },
+    {
+      "path": "skills/research/references/harness/core/POLICY.md",
+      "bytes": 2762,
+      "sha256": "4f9488d4ade76e81521820da317fc0c0b22d891af5a3ab8c8622d9fe2f89bffa"
+    },
+    {
+      "path": "skills/research/references/harness/core/versions/README.md",
+      "bytes": 612,
+      "sha256": "7d5150c067aca97de2cb4e1b480492d4497dec082cf70ff0311fd85598a471aa"
+    },
+    {
+      "path": "skills/research/references/harness/runs/TEMPLATE/brief.md",
+      "bytes": 1095,
+      "sha256": "88662a693f1a5fb63015f962b2ec13d82a3bb228bb3bb7a5d608c85a434e9bed"
+    },
+    {
+      "path": "skills/research/references/harness/runs/TEMPLATE/state.json",
+      "bytes": 360,
+      "sha256": "c936ac18f9afe4f963639a7bebba1ec8431d1bba6b22d76a67ebcbfbfcd1800a"
+    },
+    {
+      "path": "skills/research/references/harness/tests/cases.md",
+      "bytes": 5554,
+      "sha256": "6da9fb7a5875cc24c7edca65ba2f123a2fb62c2beaa0d37f91923664f70b5908"
+    },
+    {
+      "path": "skills/research/references/harness/tests/test_validate_records.py",
+      "bytes": 6096,
+      "sha256": "01be65ec4d0c6f6c1690db7355e8eb8f487c8243cdadadadf4060b56598abeed"
+    },
+    {
+      "path": "skills/research/references/methods/business.md",
+      "bytes": 6100,
+      "sha256": "1c5a7f93ec6487d808d4086280e7dc55634ee0ed27895390ad1fef17abd16558"
+    },
+    {
+      "path": "skills/research/references/methods/causal.md",
+      "bytes": 6262,
+      "sha256": "53a0142901a4c7e25ee3dc4525db603758ec781601bd43b816204348490c8a2f"
+    },
+    {
+      "path": "skills/research/references/methods/evidence.md",
+      "bytes": 9399,
+      "sha256": "4a910cc7a23b3f947ef4e2ce6e5bac552aa11fefb8adcb2fd28597762b61fbf6"
+    },
+    {
+      "path": "skills/research/references/methods/forecast.md",
+      "bytes": 5762,
+      "sha256": "6089352012fae49306e6ecfc615a44b620a9efb2d68a318659b361eaae72438c"
+    },
+    {
+      "path": "skills/research/references/methods/mapping.md",
+      "bytes": 8417,
+      "sha256": "d1ac40ee481d6f8992c1d730d4d556a68a47c54b0f559477302351bd659f90fe"
+    },
+    {
+      "path": "skills/research/references/methods/product.md",
+      "bytes": 5913,
+      "sha256": "a3134f6d5378e38d1efd0615a0777044f5a7f7e18caa48541f2d968d064b855d"
+    },
+    {
+      "path": "skills/research/references/methods/review.md",
+      "bytes": 7301,
+      "sha256": "729c2156cc898083a07cc2136ab10b126817ba8be54ac784b593c0dc8111695c"
+    },
+    {
+      "path": "skills/research/references/methods/strategy.md",
+      "bytes": 6126,
+      "sha256": "e4996b46b9a55555ebeeb2001f1cbfec699c5ee27ac781064900413d097f04ea"
+    },
+    {
+      "path": "skills/research/references/methods/tech.md",
+      "bytes": 9830,
+      "sha256": "55b23009cec206b017cfed40fb8e4acc52476703e975e6a12eb92b138790069b"
+    },
+    {
+      "path": "skills/research/references/router.md",
+      "bytes": 5485,
+      "sha256": "37c659f5f63968aeeb13d21cc2f92491ce80b3d2f1e3aa5737684454be5635dc"
+    },
+    {
+      "path": "skills/research/references/swarm.md",
+      "bytes": 5446,
+      "sha256": "b264d4e3fdfb0e95c4a40a4605296b83c39b6cfd6225a5c334bff050c35c7357"
+    },
+    {
+      "path": "skills/systematic-debugging/LICENSE.upstream",
+      "bytes": 1070,
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    {
+      "path": "skills/systematic-debugging/PORTABILITY.md",
+      "bytes": 2325,
+      "sha256": "6c5d5a5dba2b1c19a22a9aa78f8076f4a9fe6f08239f17589a0198fc8b8302c9"
+    },
+    {
+      "path": "skills/systematic-debugging/SKILL.md",
+      "bytes": 16056,
+      "sha256": "1c0afaf4c0b4ee821f0b948fcded2f17849fabdab831b3616d6e2ea31a5d95fd"
+    },
+    {
+      "path": "skills/test-driven-development/LICENSE.upstream",
+      "bytes": 1070,
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    {
+      "path": "skills/test-driven-development/PORTABILITY.md",
+      "bytes": 2331,
+      "sha256": "32c1156b833ab84965e9056b50357c3260060114820238b670fc95df0b997661"
+    },
+    {
+      "path": "skills/test-driven-development/SKILL.md",
+      "bytes": 12874,
+      "sha256": "98fd57434fd45017679e419eef404dcab045bbd2d5d69facbca2a952747ae049"
+    },
+    {
+      "path": "skills/tool-design-sprint-prototype-plan/PROVENANCE.json",
+      "bytes": 1954,
+      "sha256": "6890f2f4ab801ae9c7d7e3b0680c4b25f5a5519cecf2c73bab7a5477987a201a"
+    },
+    {
+      "path": "skills/tool-design-sprint-prototype-plan/SKILL.md",
+      "bytes": 9900,
+      "sha256": "b96c431ea917b60979677e55335dabb706043ba2cde236681b9e718ba4c3e030"
+    },
+    {
+      "path": "skills/tool-design-sprint-prototype-plan/references/EXAMPLE.md",
+      "bytes": 10819,
+      "sha256": "6bf0f1c21bfa59ca06ec694f7757df435b9750785dc721a9050b93b2dcc7d3e0"
+    },
+    {
+      "path": "skills/tool-design-sprint-prototype-plan/references/TEMPLATE.md",
+      "bytes": 7458,
+      "sha256": "2cc70f03f2a0943374226bad9224f8bcd55ed2b2e4c4b48b0c1322f9f6e13649"
+    },
+    {
+      "path": "skills/tool-design-sprint-prototype-plan/references/dependency-note.md",
+      "bytes": 894,
+      "sha256": "ce68f1be239a5008ce46c40054cb0bb42985b442fc4c3d4f7a939c2092f2b8ee"
+    },
+    {
+      "path": "skills/tool-design-sprint-prototype-plan/references/design-sprint-skills-contract.md",
+      "bytes": 21835,
+      "sha256": "8a5249e182267ea0539dbfe968ef32c94127a7da09a7e2354c9d6316952653ce"
+    },
+    {
+      "path": "skills/tool-design-sprint-test-and-score/PROVENANCE.json",
+      "bytes": 1930,
+      "sha256": "95c37bcff0557a56e66bb912886336d88dadf6a7a63141a73cffba7e1f67cfcf"
+    },
+    {
+      "path": "skills/tool-design-sprint-test-and-score/SKILL.md",
+      "bytes": 11020,
+      "sha256": "7a257a3f33f7b7903e3689fd458a2733dbb052fa2b014f480e9b9000d4a12fe8"
+    },
+    {
+      "path": "skills/tool-design-sprint-test-and-score/references/EXAMPLE.md",
+      "bytes": 12603,
+      "sha256": "12788ae6d8c6e8b4d6ede5f382ce05ca9b4409a7836f1b9fc5db364634df4312"
+    },
+    {
+      "path": "skills/tool-design-sprint-test-and-score/references/TEMPLATE.md",
+      "bytes": 5490,
+      "sha256": "cf5369e00b507530530c17d32f6624950c522799a76839492ff0999938a2e3c9"
+    },
+    {
+      "path": "skills/tool-design-sprint-test-and-score/references/design-sprint-skills-contract.md",
+      "bytes": 21835,
+      "sha256": "8a5249e182267ea0539dbfe968ef32c94127a7da09a7e2354c9d6316952653ce"
+    },
+    {
+      "path": "skills/verification-before-completion/LICENSE.upstream",
+      "bytes": 1070,
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    {
+      "path": "skills/verification-before-completion/PORTABILITY.md",
+      "bytes": 2471,
+      "sha256": "a157c8ee994056e91d0a6596afb9300e9abf33a7b61474bfb0451e0273e66054"
+    },
+    {
+      "path": "skills/verification-before-completion/SKILL.md",
+      "bytes": 29066,
+      "sha256": "88f8b081d8692a83b9c2bcf462e774b68e1b0e52fb8db9bfc4c8330b7446fefa"
+    },
+    {
+      "path": "skills/verification-before-completion/references/feature-reconciliation.md",
+      "bytes": 3492,
+      "sha256": "1e4bd6537935d0be95b5417fc3c8f8cfa43191008b33a9cc5237e9d0c50500d6"
+    },
+    {
+      "path": "skills/verification-loop/PORTABILITY.md",
+      "bytes": 3289,
+      "sha256": "2b953fad247534f27edd61037144c6e30a9f232da246371b5ba560964bcf3073"
+    },
+    {
+      "path": "skills/verification-loop/SKILL.md",
+      "bytes": 4405,
+      "sha256": "fa778983b81b6739f359391ee4d605932904bac914c8502091cb6096451ad85b"
+    },
+    {
+      "path": "skills/weekly-review-planning/SKILL.md",
+      "bytes": 5071,
+      "sha256": "56957d438f826186612b20edc7f18d2400fbd24e3afdcc978ab30f32295d6ea9"
+    },
+    {
+      "path": "skills/writing-plans/SKILL.md",
+      "bytes": 30483,
+      "sha256": "6983525668d101815c46baba77f9c8d365b30ea23778134ff9642b5b4e2d7081"
+    }
+  ]
+}

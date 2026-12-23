@@ -1,0 +1,22 @@
+{
+  "name": "good-strategy-bad-strategy",
+  "repo": "wondelai/skills",
+  "source_url": "https://github.com/wondelai/skills/blob/c172996495bed0fcd26896a9416b2093fd7073f0/good-strategy-bad-strategy/SKILL.md",
+  "raw_url": "https://raw.githubusercontent.com/wondelai/skills/c172996495bed0fcd26896a9416b2093fd7073f0/good-strategy-bad-strategy/SKILL.md",
+  "source_ref": "c172996495bed0fcd26896a9416b2093fd7073f0",
+  "source_path": "good-strategy-bad-strategy/SKILL.md",
+  "git_blob_sha": "4f01c0c409acd6ac381a96b3c8bed5007d08b59e",
+  "raw_response_sha256": "7adebf248a5aa40ef6bc34d3f379a9cd22663b8ca8086fc350c95cee6d4d2035",
+  "retrieved_at": "2026-11-05T17:36:19.364143+00:00",
+  "same_as_local": true,
+  "distribution": "Portable adapted edition within project-orchestrator 0.4.3; original source coordinates and historical local hashes retained, not a byte-preserving upstream/local copy.",
+  "local_skill_sha256": "7adebf248a5aa40ef6bc34d3f379a9cd22663b8ca8086fc350c95cee6d4d2035",
+  "portable_changes": [
+    "2026-11-09: Agent Skills metadata normalized without changing author/source attribution; client-specific requirements made conditional where needed; changed files: SKILL.md"
+  ],
+  "license": "MIT",
+  "license_text_status": "Full source license preserved at package_root/legal/LICENSE-wondelai-skills.txt; also see package_root/THIRD-PARTY-NOTICES.md and DISTRIBUTION-TERMS.md. Historical source coordinates do not imply unmodified distribution.",
+  "installation": "Only on explicit recipient deployment; install missing skills after supported security checks, preserve existing skills; never execute bundled examples or scripts as deployment.",
+  "portable_skill_sha256": "58d202a26bd344b490261d74b704219c43208d1f4738700d9e52f51c47856e37",
+  "portable_edition": "project-orchestrator-0.4.3"
+}
