@@ -1,6 +1,6 @@
 # review.md - systematic and rapid reviews
 
-Loaded at the router's discretion. Inherits general rules from core/POLICY.md and SKILL.md. Write user-facing messages in Russian.
+Loaded at the router's discretion. Inherits general rules from core/POLICY.md and SKILL.md. Write user-facing messages in the project’s primary language.
 
 ## 1. When to apply
 - «Какие исследования / доказательства по X», «что подтверждено / опровергнуто».

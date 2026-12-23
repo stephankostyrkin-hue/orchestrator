@@ -1,6 +1,6 @@
 # product.md - user jobs and signals
 
-Loaded at the router's discretion. Inherits general rules from core/POLICY.md and SKILL.md. Write user-facing messages in Russian.
+Loaded at the router's discretion. Inherits general rules from core/POLICY.md and SKILL.md. Write user-facing messages in the project’s primary language.
 
 ## 1. When to apply
 - «Почему пользователи перестают пользоваться функцией», «что мешает», «чего им не хватает»—user behavior and experience.

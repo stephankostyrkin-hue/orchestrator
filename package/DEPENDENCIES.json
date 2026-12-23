@@ -3,7 +3,7 @@
   "main_skill": {
     "name": "project-orchestrator",
     "bundled_path": "skills/project-orchestrator",
-    "portable_skill_sha256": "15897dbcb299a0c488998b4605df9d671344457c2a4688a21519da3be08f74fe"
+    "portable_skill_sha256": "7a177a56c0b6a812ae7ff56c5dacd0ca4d13dcd9c17b84b60cf5757da4b9b2b5"
   },
   "dependency_count": 43,
   "stage_skill_count": 34,
@@ -29,7 +29,7 @@
       "entry": "SKILL.md",
       "installation": "opt_in_preserve_existing",
       "source_skill_sha256": "a871c8aa03bddbce3d1a8b1ec3d3a7cd8997aa39549f799f9dbdebf768bf5505",
-      "portable_skill_sha256": "554e77327c240cf54361d098f29fd7e1c6fb3bf3b29e7f033c44f5dadd42aa9b",
+      "portable_skill_sha256": "4696c81c0d48a5e318f5b65930c0f4ed534066157ad23f71a7a61179b5cff51b",
       "public_origins": [],
       "declared_license": "MIT",
       "edition": "portable_author_adaptation",
@@ -395,7 +395,7 @@
       "entry": "SKILL.md",
       "installation": "opt_in_preserve_existing",
       "source_skill_sha256": "a084899c9e2c66ff2670d7c2acacaeb29a9e9df50ac6174d62c5747bfe951ac1",
-      "portable_skill_sha256": "95504a0f20b0022a782b2178e52ab8887a5edbeb583734199edebe3a620758dc",
+      "portable_skill_sha256": "3bbba2a5025cdbbce1a348ce7c05aec4aafbaed14a6fed62d0ace1bd80f4e618",
       "public_origins": [],
       "declared_license": "MIT",
       "edition": "portable_author_adaptation",
@@ -471,7 +471,7 @@
       "entry": "SKILL.md",
       "installation": "opt_in_preserve_existing",
       "source_skill_sha256": "03b6305cf4c94e5ee43d00f07865364742569026036b809b17446e09607e4cc2",
-      "portable_skill_sha256": "df68d3ba880b9d2d09a82cdf9e4effbde07230f5741fee2c132eb91b510e986e",
+      "portable_skill_sha256": "024066ce18539b09399458d8690f40ee17eddf3c4c40dbbd11354b77065854dd",
       "public_origins": [],
       "declared_license": "MIT",
       "edition": "portable_author_adaptation",

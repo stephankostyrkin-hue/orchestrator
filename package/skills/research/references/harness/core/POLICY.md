@@ -1,6 +1,6 @@
 # Research policy (core/POLICY.md)
 
-Standing harness rules. Apply in every mode, to every executor, at every stage. Keep wording brief: detailed procedures are in SKILL.md and references/methods/, relative to the skill root. Change rules only through section 14. All user-facing messages must be in Russian.
+Standing harness rules. Apply in every mode, to every executor, at every stage. Keep wording brief: detailed procedures are in SKILL.md and references/methods/, relative to the skill root. Change rules only through section 14. Use the project’s primary language for user-facing messages. If no language is saved, select it from the user’s first message and confirm it in the first reply.
 
 1. **Owner's decision.** Help the owner make their own decision; do not decide for them. The result provides grounds, not an order.
 2. **The task specification is fixed.** Follow the agreed specification version: mode, boundaries, constraints. Begin broad searches only after the brief is confirmed.

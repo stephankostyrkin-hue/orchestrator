@@ -13,7 +13,7 @@ metadata:
 
 # Research Harness - main skill
 
-A portable research harness for the research client. Conduct research of any type with verifiable evidence, reproducible state, and honest boundaries. Not a service or framework: instructions for an executor in an agent environment (files, search, reading, terminal, subagents). All user-facing messages must be in Russian.
+A portable research harness for the research client. Conduct research of any type with verifiable evidence, reproducible state, and honest boundaries. Not a service or framework: instructions for an executor in an agent environment (files, search, reading, terminal, subagents). Use the project’s primary language for user-facing messages. If no language is saved, select it from the user’s first message and confirm it in the first reply.
 
 Methods are in this skill's directory. Read `references/router.md` and `references/methods/*.md` for the selected method. The complete policy, contracts, template, and validation programs are bundled in `references/harness/`; the external frozen research-harness project is unnecessary. Paths `core/`, `contracts/`, `checks/`, and `runs/TEMPLATE/` below are relative to `references/harness/`; create working `runs/<id>/` directories in the current research project, not the skill library.
 

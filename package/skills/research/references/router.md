@@ -1,6 +1,6 @@
 # Method Router (references/router.md)
 
-Selects the minimum sufficient set of methods for the task. Output: a method-plan entry in the task card. All user-facing messages must be in Russian.
+Selects the minimum sufficient set of methods for the task. Output: a method-plan entry in the task card. Use the project’s primary language for user-facing messages. If no language is saved, select it from the user’s first message and confirm it in the first reply.
 
 ## Router Inputs
 

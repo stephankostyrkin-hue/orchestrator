@@ -1,6 +1,6 @@
 # strategy.md - strategy
 
-Loaded at the router's discretion. General rules are inherited from core/POLICY.md and SKILL.md. All user-facing messages must be in Russian.
+Loaded at the router's discretion. General rules are inherited from core/POLICY.md and SKILL.md. Use the project’s primary language for user-facing messages. If no language is saved, select it from the user’s first message and confirm it in the first reply.
 
 ## 1. When to use
 - «Как нам выиграть», «где играть», positioning, sustainable advantage: strategic questions about an external subject (a business, the owner's product, or a company under research).

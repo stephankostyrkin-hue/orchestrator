@@ -1,6 +1,6 @@
 # forecast.md - forecasting and scenarios
 
-Loaded at the router's discretion. General rules are inherited from core/POLICY.md and SKILL.md. All user-facing messages must be in Russian.
+Loaded at the router's discretion. General rules are inherited from core/POLICY.md and SKILL.md. Use the project’s primary language for user-facing messages. If no language is saved, select it from the user’s first message and confirm it in the first reply.
 
 ## 1. When to use
 - «Что будет с рынком / технологией / ценами через N лет».

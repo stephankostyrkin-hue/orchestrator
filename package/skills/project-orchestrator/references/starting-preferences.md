@@ -4,7 +4,7 @@ Use the user's explicit exceptions in their scope. Save a requested durable chan
 
 | ID | Default |
 |---|---|
-| P1 | Lead with the result. Match the user's language, detail and format. |
+| P1 | Lead with the result. Use the project’s saved primary language and match the user's requested detail and format. |
 | P2 | Check suitable existing methods before building. Keep the search proportionate. |
 | P3 | For substantial work explain the route and checks briefly. Omit visible planning when requested. |
 | P4 | Reuse existing authority. Honor requested checkpoints and continue independent work. |

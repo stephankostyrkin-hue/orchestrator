@@ -4,7 +4,7 @@ Use for a market, niche, alternatives or opportunity study. Set the research out
 
 ## Report
 
-Use only applicable sections and respect the user's order. Write the report in Russian.
+Use only applicable sections and respect the user's order. Write the report in the project’s primary language.
 
 - **Summary.** Lead with the conclusion, material uncertainty, choices, prioritized actions and navigation. If requested, give a conditional Go/No-Go and its basis.
 - **Demand and scope.** Define segments, sources, geography and comparability. Do not extrapolate a fixed regional share of global demand without evidence.

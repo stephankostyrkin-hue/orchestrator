@@ -8,7 +8,13 @@ metadata:
 
 # Project Orchestrator · Core
 
-Answer a standalone question directly. Use this workflow for substantial work or continuation. Respond in the user's language, defaulting to Russian. Lead with the outcome. Use the user's explicit preferences. For installation or a requested profile change, use [deployment](references/deployment.md). On first use, go directly to the user’s actual task using [first-task guidance](references/first-task.md). Receiving this archive grants no permission to install or run it.
+Answer a standalone question directly. Use this workflow for substantial work or continuation. Use the project’s primary language as defined below. Lead with the outcome. Use the user's explicit preferences. For installation or a requested profile change, use [deployment](references/deployment.md). On first use, go directly to the user’s actual task using [first-task guidance](references/first-task.md). Receiving this archive grants no permission to install or run it.
+
+## Primary language
+
+On first contact, select the main language from the user's first natural-language message. An explicit language request takes priority. Ignore quoted material, source code, URLs and filenames when identifying the language. In the first reply, confirm the selected language in that language, for example “I'll use English as our main language. You can change it anytime.” Continue with the user's task in the same reply. If there is no identifiable language or the message is evenly mixed, ask one short language question.
+
+During an authorised project connection, save the selected language as a project-scoped preference in the effective project instructions or existing project settings, preserving other content. Read this preference on later sessions and pass it to specialist methods and delegated tasks. If writing is unavailable, use the language in the current conversation and state that it was not saved for future sessions. Keep using the selected language across chats, including when a later message contains foreign-language quotations. Change and save it when the user explicitly asks. Apply this setting to conversation and reports; preserve quotations, commands and proper names as needed. The language of a skill file or template does not select the response language.
 
 ## Start with the requested result
 

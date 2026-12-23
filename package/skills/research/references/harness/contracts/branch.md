@@ -38,7 +38,7 @@ Record every branch transition in events.jsonl (what, when, result) and state.br
 ## Accepting a return
 - Always check required fields (format, locators, identifiers).
 - Spot-check substantive grounds (1-2 evidence items per return: the quote is actually in the source, the link works).
-- Describe return defects specifically, in Russian: «нет локатора у ev-14», «цитата не совпадает с сохранённым текстом», not «переделай».
+- Describe return defects specifically, in the project’s primary language: «нет локатора у ev-14», «цитата не совпадает с сохранённым текстом», not «переделай».
 - After acceptance, one responsible component (parent session/coordinator) writes shared registries, not every subagent.
 
 ## Duplicate searches

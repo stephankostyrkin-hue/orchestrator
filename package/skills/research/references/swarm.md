@@ -1,6 +1,6 @@
 # Swarm Workflow: Roles and Subagents (references/swarm.md)
 
-Load alongside SKILL.md in full mode. Mechanics source: analysis of open-source research agents dated 26.09.2026 (deepagents, STORM, gpt-researcher, deep-research-agent, Openclaw-Metis/deep-research, agent-verify). Ideas are adapted; code is not borrowed (policy item 9). All user-facing messages must be in Russian.
+Load alongside SKILL.md in full mode. Mechanics source: analysis of open-source research agents dated 26.09.2026 (deepagents, STORM, gpt-researcher, deep-research-agent, Openclaw-Metis/deep-research, agent-verify). Ideas are adapted; code is not borrowed (policy item 9). Use the project’s primary language for user-facing messages. If no language is saved, select it from the user’s first message and confirm it in the first reply.
 
 ## Roles
 

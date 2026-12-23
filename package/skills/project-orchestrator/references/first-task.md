@@ -1,5 +1,8 @@
 # Первая задача
 
+Before the first useful result, confirm the main language selected by the primary-language rule in SKILL.md. Read an existing saved project preference before selecting a new one.
+
+
 Применяй при первом знакомстве или когда человек спрашивает, с чего начать. Не повторяй вводный диалог при продолжении.
 
 ## Начни с того, что уже есть

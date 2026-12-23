@@ -35,18 +35,18 @@
     },
     {
       "path": "CONNECT.en.txt",
-      "bytes": 505,
-      "sha256": "f72b574d22d7d3ba366bc20467d90828e96b81742b57d2151b6381a202879027"
+      "bytes": 771,
+      "sha256": "8bf24b4407b158827ecb8d414d8b43436979c09a861a52fdebbb6bb9d8917df9"
     },
     {
       "path": "CONNECT.txt",
-      "bytes": 894,
-      "sha256": "a73dd35ba73490d4bec804e3a6d7e41b3f7d92030899b1b8c5744095e41e509e"
+      "bytes": 1391,
+      "sha256": "a359ba48c191bceabaac35fe2ce971af45c6ebb2f884a49935e1c6e2ade37e19"
     },
     {
       "path": "DEPENDENCIES.json",
       "bytes": 30362,
-      "sha256": "29bb4b062529835529b12faf0e364feaa083c2a58e5547ecd645da3891300d9f"
+      "sha256": "d8f5eb4c6e52eeb6b6f7961148c90095501287c24ece127510e472ec0c7b0183"
     },
     {
       "path": "DISTRIBUTION-TERMS.md",
@@ -190,8 +190,8 @@
     },
     {
       "path": "skills/agent-fanout-research/SKILL.md",
-      "bytes": 40157,
-      "sha256": "554e77327c240cf54361d098f29fd7e1c6fb3bf3b29e7f033c44f5dadd42aa9b"
+      "bytes": 40194,
+      "sha256": "4696c81c0d48a5e318f5b65930c0f4ed534066157ad23f71a7a61179b5cff51b"
     },
     {
       "path": "skills/agent-fanout-research/references/ab-runs-hermes.md",
@@ -200,8 +200,8 @@
     },
     {
       "path": "skills/agent-fanout-research/references/market-analysis-report.md",
-      "bytes": 3739,
-      "sha256": "cfddb43783c645ed2c45247a0c8e2473451cd52daa4358c0209338bddb252121"
+      "bytes": 3764,
+      "sha256": "3611b4acfd358ff95f9cd1e94c3edc4ed190967e683c0d6293bbae7f6f9eafb7"
     },
     {
       "path": "skills/agent-fanout-research/references/oss-landscape-scouting.md",
@@ -210,8 +210,8 @@
     },
     {
       "path": "skills/agent-fanout-research/references/owner-report-pipeline.md",
-      "bytes": 3759,
-      "sha256": "32aaa6a708e4fd812d7d85568cea27c136d35d42b7785496365f583919876854"
+      "bytes": 3784,
+      "sha256": "949abaad01e8277638140fadf5d13b3eb7487fbd3c845d58c30b7b6b21b4c001"
     },
     {
       "path": "skills/agent-fanout-research/references/quota-recovery.md",
@@ -230,13 +230,13 @@
     },
     {
       "path": "skills/agent-fanout-research/references/skill-adoption.md",
-      "bytes": 3298,
-      "sha256": "eeb8c89d88ac69b9dd5b8a2da92f221fb2fe9b632760848e7a556734bedbbe60"
+      "bytes": 3323,
+      "sha256": "9fd3372b575836d5c393ff7564c3ddebca3b4979a1232ef68fb30a4120fbadd6"
     },
     {
       "path": "skills/agent-fanout-research/references/tool-duels.md",
-      "bytes": 1618,
-      "sha256": "3e206cf70f67e0de1dc00b073149586c308536706b9c53da212626b44c1b0897"
+      "bytes": 1643,
+      "sha256": "d55c8ce69e16d189b1c49c0631e884f8983f8c22f0c4ed029c5c06b5e2488ef3"
     },
     {
       "path": "skills/agent-fanout-research/references/workflow-audits.md",
@@ -950,8 +950,8 @@
     },
     {
       "path": "skills/project-orchestrator/SKILL.md",
-      "bytes": 4876,
-      "sha256": "15897dbcb299a0c488998b4605df9d671344457c2a4688a21519da3be08f74fe"
+      "bytes": 6189,
+      "sha256": "7a177a56c0b6a812ae7ff56c5dacd0ca4d13dcd9c17b84b60cf5757da4b9b2b5"
     },
     {
       "path": "skills/project-orchestrator/references/delegation.md",
@@ -970,8 +970,8 @@
     },
     {
       "path": "skills/project-orchestrator/references/first-task.md",
-      "bytes": 6104,
-      "sha256": "0c0d544acee5b8e10d395aa661b8f97663fa65741c9ad78fa9950f59bc8c076a"
+      "bytes": 6285,
+      "sha256": "60a4d7e071ff0fcd6ce09b296a391fe9d6b6af833be8f5e970ce5cc6aeaecc11"
     },
     {
       "path": "skills/project-orchestrator/references/pipeline.json",
@@ -985,8 +985,8 @@
     },
     {
       "path": "skills/project-orchestrator/references/starting-preferences.md",
-      "bytes": 1089,
-      "sha256": "b1e71f0064eab13af5e0b9f29a4149a4aa4bb3731cab2904c9efe63a7c796f2f"
+      "bytes": 1136,
+      "sha256": "df7d9d4545183dda6dfed4b38e2c209fc449784e98c3ad1448e71075e5b40635"
     },
     {
       "path": "skills/project-orchestrator/references/vibe-coding.md",
@@ -1040,8 +1040,8 @@
     },
     {
       "path": "skills/research/SKILL.md",
-      "bytes": 14452,
-      "sha256": "df68d3ba880b9d2d09a82cdf9e4effbde07230f5741fee2c132eb91b510e986e"
+      "bytes": 14572,
+      "sha256": "024066ce18539b09399458d8690f40ee17eddf3c4c40dbbd11354b77065854dd"
     },
     {
       "path": "skills/research/references/harness/checks/README.md",
@@ -1060,8 +1060,8 @@
     },
     {
       "path": "skills/research/references/harness/contracts/branch.md",
-      "bytes": 3120,
-      "sha256": "06a2f1812e05f14b6484320737adef0ab5c2bc55c0b2276534af0290b5b2f55a"
+      "bytes": 3145,
+      "sha256": "e30bdcfea1b06f6675ea0a783559651928e4b1d253a7c40283cf13a9508e182d"
     },
     {
       "path": "skills/research/references/harness/contracts/entities.md",
@@ -1075,8 +1075,8 @@
     },
     {
       "path": "skills/research/references/harness/core/POLICY.md",
-      "bytes": 2762,
-      "sha256": "4f9488d4ade76e81521820da317fc0c0b22d891af5a3ab8c8622d9fe2f89bffa"
+      "bytes": 2882,
+      "sha256": "adaa41a7be7a157c5f3090e219863b1b0b02690e062d136089e86722adbfe4fe"
     },
     {
       "path": "skills/research/references/harness/core/versions/README.md",
@@ -1105,58 +1105,58 @@
     },
     {
       "path": "skills/research/references/methods/business.md",
-      "bytes": 6100,
-      "sha256": "1c5a7f93ec6487d808d4086280e7dc55634ee0ed27895390ad1fef17abd16558"
+      "bytes": 6220,
+      "sha256": "c4879e8e4d943e736dd727069b6d7cc4a0c365bae74ca177774106f9e3b52b45"
     },
     {
       "path": "skills/research/references/methods/causal.md",
-      "bytes": 6262,
-      "sha256": "53a0142901a4c7e25ee3dc4525db603758ec781601bd43b816204348490c8a2f"
+      "bytes": 6382,
+      "sha256": "2684856c1fa1872e8319f64805493e6f7a5ed7ccfd3e840bd844e8f38f744e80"
     },
     {
       "path": "skills/research/references/methods/evidence.md",
-      "bytes": 9399,
-      "sha256": "4a910cc7a23b3f947ef4e2ce6e5bac552aa11fefb8adcb2fd28597762b61fbf6"
+      "bytes": 9424,
+      "sha256": "f6e85fecdee00a0023f2c0b883625a354569bc5a100fe630e39e49be90540f36"
     },
     {
       "path": "skills/research/references/methods/forecast.md",
-      "bytes": 5762,
-      "sha256": "6089352012fae49306e6ecfc615a44b620a9efb2d68a318659b361eaae72438c"
+      "bytes": 5882,
+      "sha256": "db4975769fb0788e4db72ae1a915b45373b4301c70e7a65f2cc0c4eff6eb1ea0"
     },
     {
       "path": "skills/research/references/methods/mapping.md",
-      "bytes": 8417,
-      "sha256": "d1ac40ee481d6f8992c1d730d4d556a68a47c54b0f559477302351bd659f90fe"
+      "bytes": 8537,
+      "sha256": "7fbd49047c914098d20da931bd5b270eeed3cf81058a96174836916f26a71f89"
     },
     {
       "path": "skills/research/references/methods/product.md",
-      "bytes": 5913,
-      "sha256": "a3134f6d5378e38d1efd0615a0777044f5a7f7e18caa48541f2d968d064b855d"
+      "bytes": 5938,
+      "sha256": "fae5572270da0e319c74eac185c6bcf86f1f3c323a8b1e1ab2b47955852fc86c"
     },
     {
       "path": "skills/research/references/methods/review.md",
-      "bytes": 7301,
-      "sha256": "729c2156cc898083a07cc2136ab10b126817ba8be54ac784b593c0dc8111695c"
+      "bytes": 7326,
+      "sha256": "1c01eb269f40f531d44cc7a65f1d220e7460520ec17b59c6357c18dd899fc790"
     },
     {
       "path": "skills/research/references/methods/strategy.md",
-      "bytes": 6126,
-      "sha256": "e4996b46b9a55555ebeeb2001f1cbfec699c5ee27ac781064900413d097f04ea"
+      "bytes": 6246,
+      "sha256": "9971c84a345ea28f8ebac8ff2eb58a0ea0493d569e3d93c023d6548014e326ec"
     },
     {
       "path": "skills/research/references/methods/tech.md",
-      "bytes": 9830,
-      "sha256": "55b23009cec206b017cfed40fb8e4acc52476703e975e6a12eb92b138790069b"
+      "bytes": 9855,
+      "sha256": "1b296fb5689add4884913ca98ddb397250eeac7aa71f8930e6ca24f92e9d797e"
     },
     {
       "path": "skills/research/references/router.md",
-      "bytes": 5485,
-      "sha256": "37c659f5f63968aeeb13d21cc2f92491ce80b3d2f1e3aa5737684454be5635dc"
+      "bytes": 5605,
+      "sha256": "289df78562665649bf88a57fb65ebf71fd1e9f22e8bdfca7c3673cca5d8d628c"
     },
     {
       "path": "skills/research/references/swarm.md",
-      "bytes": 5446,
-      "sha256": "b264d4e3fdfb0e95c4a40a4605296b83c39b6cfd6225a5c334bff050c35c7357"
+      "bytes": 5566,
+      "sha256": "42935de259004a22efdc1a3ced9347911592d192a115f6551522a2a128e78b4a"
     },
     {
       "path": "skills/systematic-debugging/LICENSE.upstream",

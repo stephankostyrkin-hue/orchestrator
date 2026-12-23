@@ -5,7 +5,7 @@ Use for a clear account of what works, how it works, what is pending and which d
 ## Ordered production and checks
 
 1. **Inventory.** Inspect in read-only scope. Document user-visible capability, exact evidence paths, live/mock status and remaining work. Label parallel work or intentional RED tests.
-2. **Draft.** Lead in Russian with observed function and proof, cause of delay, dated milestones and decisions needed. Use comparisons and precise examples.
+2. **Draft.** Lead in the project’s primary language with observed function and proof, cause of delay, dated milestones and decisions needed. Use comparisons and precise examples.
 3. **Style guide.** When needed write a short guide for summary-first, accessible language, consistent terms and status. Follow existing examples where provided.
 4. **Fact check.** Verify every figure against its primary record, commit or snapshot. Use «✓ файл X», «✗ в действительности Y», «⚠ не проверено — почему». Honor read-only access and test exclusions. If a reviewer hits limits recover completed verdicts from authorized logs and resume only missing checks. Apply valid corrections before the next stage.
 5. **Clarity edit.** Return old → new edits. Explain terms on first use, check analogies and remove repetition. Add a short legend for meaningful identifiers. Apply targeted replacements, reading real bytes if an anchor fails due to homoglyphs. Verify affected content and file size.

@@ -29,4 +29,4 @@ Present the component list, changes, dependencies, risks, checks and rollback be
 
 With permission use an isolated project and one actual accepted result: entry, approval, applicable method, output, check, saved state. Then test fresh context, changed decision, unknown external outcome and a scoped stop. Keep protections. Compare baseline and candidate for requested output, repeated approvals, writes and manual reminders. Report tested limits; claim advantage only with measurement.
 
-For a proposed full transition present in Russian the function, evidence on each side, unknowns, preserved or lost behavior and next verification. Keep untested personalization, isolation and memory conditional. Recommend with evidence and leave the final choice with the owner.
+For a proposed full transition present in the project’s primary language the function, evidence on each side, unknowns, preserved or lost behavior and next verification. Keep untested personalization, isolation and memory conditional. Recommend with evidence and leave the final choice with the owner.
