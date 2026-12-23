@@ -56,8 +56,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5578,
-      "sha256": "ed7119f31a7f1c0dad9c0ab4ce7863a5e60395713c17b7fb6af98da9a0bda72a"
+      "bytes": 8577,
+      "sha256": "5f472db12e3a62dfda4cadd051edb97bc891f0781ad356b74271c16a26beaac1"
     },
     {
       "path": "START-HERE.md",
@@ -141,8 +141,8 @@
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 4123,
-      "sha256": "b16307de580d2e44970993b3690cbccdaad24fab71422889a622cd3a57f11acc"
+      "bytes": 651,
+      "sha256": "86bdebf35a74f36875e0396b2e5e7fa060744bcdd2e8cbfac28692605f796a35"
     },
     {
       "path": "docs/developer-checks.json",
